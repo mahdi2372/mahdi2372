@@ -1,14 +1,14 @@
 <div align="center">
   <a href="https://mahdi-islam.vercel.app/">
-    <img src="./assets/render/cyberpunk-neon-20261227175143/hero.svg" width="100%" alt="MD Mahdi Islam — Animated 3D Developer Profile" />
+    <img src="./assets/render/cyberpunk-neon-20261227175206/hero.svg" width="100%" alt="MD Mahdi Islam — Animated 3D Developer Profile" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://mahdi-islam.vercel.app/"><img src="./assets/render/cyberpunk-neon-20261227175143/btn-portfolio.svg" height="28" alt="Portfolio" /></a>
-  <a href="https://github.com/mahdi2372?tab=repositories"><img src="./assets/render/cyberpunk-neon-20261227175143/btn-repos.svg" height="28" alt="Repositories" /></a>
-  <a href="mailto:mahdiislam237@gmail.com"><img src="./assets/render/cyberpunk-neon-20261227175143/btn-email.svg" height="28" alt="Email" /></a>
-  <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml"><img src="./assets/render/cyberpunk-neon-20261227175143/btn-theme.svg" height="28" alt="Switch Theme" /></a>
+  <a href="https://mahdi-islam.vercel.app/"><img src="./assets/render/cyberpunk-neon-20261227175206/btn-portfolio.svg" height="28" alt="Portfolio" /></a>
+  <a href="https://github.com/mahdi2372?tab=repositories"><img src="./assets/render/cyberpunk-neon-20261227175206/btn-repos.svg" height="28" alt="Repositories" /></a>
+  <a href="mailto:mahdiislam237@gmail.com"><img src="./assets/render/cyberpunk-neon-20261227175206/btn-email.svg" height="28" alt="Email" /></a>
+  <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml"><img src="./assets/render/cyberpunk-neon-20261227175206/btn-theme.svg" height="28" alt="Switch Theme" /></a>
   <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml"><img src="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml/badge.svg" height="24" alt="Real-Time Telemetry Sync" /></a>
 </p>
 
@@ -23,7 +23,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/render/cyberpunk-neon-20261227175143/stickers.svg" width="100%" alt="Holographic 3D Focus Stickers: 3D & Motion UI, Systems Build, Defensive Security, CI/CD Shipper" />
+  <img src="./assets/render/cyberpunk-neon-20261227175206/stickers.svg" width="100%" alt="Holographic 3D Focus Stickers: 3D & Motion UI, Systems Build, Defensive Security, CI/CD Shipper" />
 </div>
 
 ---
@@ -39,18 +39,18 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 ## Live Telemetry & Contribution Snake
 
 <div align="center">
-  <img src="./assets/render/cyberpunk-neon-20261227175143/telemetry-live.svg" width="100%" alt="Real-Time GitHub Telemetry HUD, 20-Week Contribution Matrix, and Verified Code Footprint" />
+  <img src="./assets/render/cyberpunk-neon-20261227175206/telemetry-live.svg" width="100%" alt="Real-Time GitHub Telemetry HUD, 20-Week Contribution Matrix, and Verified Code Footprint" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/render/cyberpunk-neon-20261227175143/snake-premium.svg" width="100%" alt="Animated Contribution Snake Game eating real 365-day GitHub contributions" />
+  <img src="./assets/render/cyberpunk-neon-20261227175206/snake-premium.svg" width="100%" alt="Animated Contribution Snake Game eating real 365-day GitHub contributions" />
 </div>
 
 <!-- LIVE_SNAPSHOT_START -->
 <p align="center">
-  <sub>🟢 <b>Live Synced:</b> <code>2026-12-27 23:51 BDT</code> · <b>Theme:</b> <code>cyberpunk-neon</code> · <b>Repos:</b> <code>84 (24 pub · 60 priv)</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
+  <sub>🟢 <b>Live Synced:</b> <code>2026-12-27 23:52 BDT</code> · <b>Theme:</b> <code>cyberpunk-neon</code> · <b>Repos:</b> <code>84 (24 pub · 60 priv)</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
 </p>
 
 <details>
@@ -118,7 +118,7 @@ Switch the entire profile aesthetic (hero 3D scene, stickers, live telemetry HUD
 ## Focus Areas
 
 <div align="center">
-  <img src="./assets/render/cyberpunk-neon-20261227175143/layers-3d.svg" width="100%" alt="3D Isometric Engineering Layers: Web & 3D UI, Automation, Android & Windows, Systems & Defensive Security" />
+  <img src="./assets/render/cyberpunk-neon-20261227175206/layers-3d.svg" width="100%" alt="3D Isometric Engineering Layers: Web & 3D UI, Automation, Android & Windows, Systems & Defensive Security" />
 </div>
 
 <br />
@@ -144,7 +144,7 @@ Switch the entire profile aesthetic (hero 3D scene, stickers, live telemetry HUD
 ## Engineering Standard
 
 <div align="center">
-  <img src="./assets/render/cyberpunk-neon-20261227175143/workflow.svg" width="100%" alt="3D Engineering Workflow: Analyze, Design, Build, Verify" />
+  <img src="./assets/render/cyberpunk-neon-20261227175206/workflow.svg" width="100%" alt="3D Engineering Workflow: Analyze, Design, Build, Verify" />
 </div>
 
 <br />
@@ -177,5 +177,5 @@ Open to collaborations across web product engineering, desktop/Android utilities
 </p>
 
 <div align="center">
-  <img src="./assets/render/cyberpunk-neon-20261227175143/footer.svg" width="100%" alt="Design with clarity • Ship responsibly" />
+  <img src="./assets/render/cyberpunk-neon-20261227175206/footer.svg" width="100%" alt="Design with clarity • Ship responsibly" />
 </div>
