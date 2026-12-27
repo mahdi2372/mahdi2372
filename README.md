@@ -43,6 +43,12 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 ## Focus Areas
 
+<div align="center">
+  <img src="./assets/layers-3d.svg" width="100%" alt="3D Isometric Engineering Layers: Web & 3D UI, Automation, Android & Windows, Systems & Defensive Security" />
+</div>
+
+<br />
+
 - **Web & Digital Design** — Responsive interfaces, React and TypeScript applications, Three.js visuals, design systems, and motion-driven UX.
 - **Desktop & Mobile Engineering** — Native Android apps (`Java`, `Kotlin`, Material 3) and lightweight Windows desktop utilities (`C#`, `.NET`).
 - **Defensive Security & Systems** — Windows internals, PE inspection, forensic posture checks, integrity validation, and defensive audit suites.

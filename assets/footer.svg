@@ -1,34 +1,56 @@
-<svg width="880" height="104" viewBox="0 0 880 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ft-title ft-desc">
-  <title id="ft-title">MD Mahdi Islam profile footer</title>
-  <desc id="ft-desc">Closing banner reading Design with clarity, ship responsibly.</desc>
+<svg width="880" height="114" viewBox="0 0 880 114" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ft-title ft-desc">
+  <title id="ft-title">MD Mahdi Islam Animated Profile Footer</title>
+  <desc id="ft-desc">Animated closing banner reading Design with clarity, ship responsibly.</desc>
   <defs>
     <clipPath id="ftClip">
-      <rect x="1" y="1" width="878" height="102" rx="16"/>
+      <rect x="1" y="1" width="878" height="112" rx="16"/>
     </clipPath>
-    <linearGradient id="ftBg" x1="0" y1="0" x2="880" y2="104" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#090D16"/>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="880" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B14"/>
       <stop offset="0.5" stop-color="#0F172A"/>
-      <stop offset="1" stop-color="#090D16"/>
+      <stop offset="1" stop-color="#070B14"/>
     </linearGradient>
-    <linearGradient id="ftLine" x1="48" y1="40" x2="832" y2="40" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ftLine" x1="48" y1="42" x2="832" y2="42" gradientUnits="userSpaceOnUse">
       <stop stop-color="#06B6D4" stop-opacity="0"/>
       <stop offset="0.2" stop-color="#06B6D4"/>
       <stop offset="0.5" stop-color="#8B5CF6"/>
       <stop offset="0.8" stop-color="#22C55E"/>
       <stop offset="1" stop-color="#22C55E" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="ftSweep" x1="-160" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9FF63" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C9FF63" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+      <animate attributeName="x1" values="-160;880" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1040" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
     <pattern id="ftGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.06"/>
+      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.055"/>
     </pattern>
+    <filter id="ftGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
 
   <g clip-path="url(#ftClip)">
-    <rect width="880" height="104" fill="url(#ftBg)"/>
-    <rect width="880" height="104" fill="url(#ftGrid)"/>
+    <rect width="880" height="114" fill="url(#ftBg)"/>
+    <rect width="880" height="114" fill="url(#ftGrid)"/>
+    <!-- Subtle perspective floor accents -->
+    <path d="M 440 42 L 160 114 M 440 42 L 300 114 M 440 42 L 580 114 M 440 42 L 720 114" stroke="#06B6D4" stroke-opacity="0.08" stroke-width="1"/>
   </g>
-  <rect x="1" y="1" width="878" height="102" rx="16" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="112" rx="16" stroke="#1E293B" stroke-width="1.5"/>
 
-  <path d="M48 40H832" stroke="url(#ftLine)" stroke-width="2"/>
-  <circle cx="440" cy="40" r="5" fill="#06B6D4"/>
-  <text x="440" y="74" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3">DESIGN WITH CLARITY&#160;&#160;•&#160;&#160;SHIP RESPONSIBLY</text>
+  <rect x="48" y="41" width="784" height="2" rx="1" fill="url(#ftLine)"/>
+  <rect x="48" y="40.75" width="784" height="2.5" rx="1.25" fill="url(#ftSweep)"/>
+
+  <!-- Pulsing center 3D diamond beacon -->
+  <g transform="translate(440 42)">
+    <polygon points="0,-9 9,0 0,9 -9,0" fill="#0B1324" stroke="#06B6D4" stroke-width="1.6"/>
+    <circle r="3.5" fill="#C9FF63" filter="url(#ftGlow)">
+      <animate attributeName="r" values="2.5;4.5;2.5" keyTimes="0;0.5;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="440" y="82" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3">DESIGN WITH CLARITY&#160;&#160;•&#160;&#160;SHIP RESPONSIBLY</text>
 </svg>

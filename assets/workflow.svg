@@ -1,58 +1,97 @@
-<svg width="880" height="176" viewBox="0 0 880 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wf-title wf-desc">
-  <title id="wf-title">Engineering Workflow</title>
-  <desc id="wf-desc">Four-stage engineering workflow: Analyze, Design, Build, and Verify.</desc>
+<svg width="880" height="188" viewBox="0 0 880 188" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">3D Engineering Workflow</title>
+  <desc id="wf-desc">Four elevated 3D glass workflow stages: Analyze, Design, Build, and Verify.</desc>
   <defs>
     <clipPath id="wfClip">
-      <rect x="1" y="1" width="878" height="174" rx="16"/>
+      <rect x="1" y="1" width="878" height="186" rx="16"/>
     </clipPath>
-    <linearGradient id="wfBg" x1="0" y1="0" x2="880" y2="176" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#090D16"/>
+    <linearGradient id="wfBg" x1="0" y1="0" x2="880" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B14"/>
       <stop offset="0.5" stop-color="#0F172A"/>
       <stop offset="1" stop-color="#111827"/>
     </linearGradient>
     <pattern id="wfGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.06"/>
+      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.055"/>
     </pattern>
+    <filter id="wfGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
 
   <g clip-path="url(#wfClip)">
-    <rect width="880" height="176" fill="url(#wfBg)"/>
-    <rect width="880" height="176" fill="url(#wfGrid)"/>
+    <rect width="880" height="188" fill="url(#wfBg)"/>
+    <rect width="880" height="188" fill="url(#wfGrid)"/>
   </g>
-  <rect x="1" y="1" width="878" height="174" rx="16" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="186" rx="16" stroke="#1E293B" stroke-width="1.5"/>
 
   <text x="32" y="38" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2.5">ENGINEERING WORKFLOW</text>
 
-  <path d="M222 104H237M432 104H447M642 104H657" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-  <path d="M233 99L239 104L233 109M443 99L449 104L443 109M653 99L659 104L653 109" stroke="#06B6D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-
+  
+  <path d="M 223 105 L 239 105" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 234 100 L 239 105 L 234 110" stroke="#06B6D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="3.2" fill="#C9FF63" filter="url(#wfGlow)">
+    <animateMotion path="M 223 105 L 239 105" dur="1.8s" begin="0.00s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M 433 105 L 449 105" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 444 100 L 449 105 L 444 110" stroke="#06B6D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="3.2" fill="#C9FF63" filter="url(#wfGlow)">
+    <animateMotion path="M 433 105 L 449 105" dur="1.8s" begin="0.55s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M 643 105 L 659 105" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 654 100 L 659 105 L 654 110" stroke="#06B6D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="3.2" fill="#C9FF63" filter="url(#wfGlow)">
+    <animateMotion path="M 643 105 L 659 105" dur="1.8s" begin="1.10s" repeatCount="indefinite"/>
+  </circle>
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <g transform="translate(32 58)">
-      <rect width="186" height="92" rx="12" fill="#0B1220" stroke="#06B6D4" stroke-opacity="0.7"/>
-      <text x="16" y="28" fill="#06B6D4" font-size="12.5" font-weight="800" letter-spacing="1.5">01 · ANALYZE</text>
-      <text x="16" y="55" fill="#F8FAFC" font-size="17" font-weight="700">Define Scope</text>
-      <text x="16" y="77" fill="#94A3B8" font-size="13">Evidence first</text>
-    </g>
-
-    <g transform="translate(242 58)">
-      <rect width="186" height="92" rx="12" fill="#0B1220" stroke="#8B5CF6" stroke-opacity="0.7"/>
-      <text x="16" y="28" fill="#A78BFA" font-size="12.5" font-weight="800" letter-spacing="1.5">02 · DESIGN</text>
-      <text x="16" y="55" fill="#F8FAFC" font-size="17" font-weight="700">Pick Stack</text>
-      <text x="16" y="77" fill="#94A3B8" font-size="13">Least privilege</text>
-    </g>
-
-    <g transform="translate(452 58)">
-      <rect width="186" height="92" rx="12" fill="#0B1220" stroke="#0EA5E9" stroke-opacity="0.7"/>
-      <text x="16" y="28" fill="#38BDF8" font-size="12.5" font-weight="800" letter-spacing="1.5">03 · BUILD</text>
-      <text x="16" y="55" fill="#F8FAFC" font-size="17" font-weight="700">Ship Quality</text>
-      <text x="16" y="77" fill="#94A3B8" font-size="13">Tested &amp; clean</text>
-    </g>
-
-    <g transform="translate(662 58)">
-      <rect width="186" height="92" rx="12" fill="#0B1220" stroke="#22C55E" stroke-opacity="0.7"/>
-      <text x="16" y="28" fill="#22C55E" font-size="12.5" font-weight="800" letter-spacing="1.5">04 · VERIFY</text>
-      <text x="16" y="55" fill="#F8FAFC" font-size="17" font-weight="700">Document All</text>
-      <text x="16" y="77" fill="#94A3B8" font-size="13">Reproducible CI</text>
-    </g>
+    
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-2.5;0,2.5;0,-2.5" keyTimes="0;0.5;1" dur="5s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <!-- 3D extruded depth slab -->
+    <rect x="35" y="64" width="186" height="94" rx="13" fill="#083344" stroke="#06B6D4" stroke-opacity="0.32"/>
+    <!-- Frosted glass top card -->
+    <rect x="32" y="58" width="186" height="94" rx="13" fill="#0B1324" fill-opacity="0.95" stroke="#06B6D4" stroke-opacity="0.72" stroke-width="1.3"/>
+    <!-- Specular top rim -->
+    <line x1="46" y1="59" x2="204" y2="59" stroke="#06B6D4" stroke-opacity="0.9" stroke-width="1.5"/>
+    <text x="48" y="86" fill="#06B6D4" font-size="12.5" font-weight="800" letter-spacing="1.5">01 · ANALYZE</text>
+    <text x="48" y="113" fill="#F8FAFC" font-size="17" font-weight="700">Define Scope</text>
+    <text x="48" y="136" fill="#94A3B8" font-size="13">Evidence first</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-2.5;0,2.5;0,-2.5" keyTimes="0;0.5;1" dur="5s" begin="0.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <!-- 3D extruded depth slab -->
+    <rect x="245" y="64" width="186" height="94" rx="13" fill="#2E1065" stroke="#8B5CF6" stroke-opacity="0.32"/>
+    <!-- Frosted glass top card -->
+    <rect x="242" y="58" width="186" height="94" rx="13" fill="#0B1324" fill-opacity="0.95" stroke="#8B5CF6" stroke-opacity="0.72" stroke-width="1.3"/>
+    <!-- Specular top rim -->
+    <line x1="256" y1="59" x2="414" y2="59" stroke="#8B5CF6" stroke-opacity="0.9" stroke-width="1.5"/>
+    <text x="258" y="86" fill="#8B5CF6" font-size="12.5" font-weight="800" letter-spacing="1.5">02 · DESIGN</text>
+    <text x="258" y="113" fill="#F8FAFC" font-size="17" font-weight="700">Pick Stack</text>
+    <text x="258" y="136" fill="#94A3B8" font-size="13">Least privilege</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-2.5;0,2.5;0,-2.5" keyTimes="0;0.5;1" dur="5s" begin="0.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <!-- 3D extruded depth slab -->
+    <rect x="455" y="64" width="186" height="94" rx="13" fill="#0C4A6E" stroke="#0EA5E9" stroke-opacity="0.32"/>
+    <!-- Frosted glass top card -->
+    <rect x="452" y="58" width="186" height="94" rx="13" fill="#0B1324" fill-opacity="0.95" stroke="#0EA5E9" stroke-opacity="0.72" stroke-width="1.3"/>
+    <!-- Specular top rim -->
+    <line x1="466" y1="59" x2="624" y2="59" stroke="#0EA5E9" stroke-opacity="0.9" stroke-width="1.5"/>
+    <text x="468" y="86" fill="#0EA5E9" font-size="12.5" font-weight="800" letter-spacing="1.5">03 · BUILD</text>
+    <text x="468" y="113" fill="#F8FAFC" font-size="17" font-weight="700">Ship Quality</text>
+    <text x="468" y="136" fill="#94A3B8" font-size="13">Tested &amp; clean</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-2.5;0,2.5;0,-2.5" keyTimes="0;0.5;1" dur="5s" begin="1.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <!-- 3D extruded depth slab -->
+    <rect x="665" y="64" width="186" height="94" rx="13" fill="#052E16" stroke="#22C55E" stroke-opacity="0.32"/>
+    <!-- Frosted glass top card -->
+    <rect x="662" y="58" width="186" height="94" rx="13" fill="#0B1324" fill-opacity="0.95" stroke="#22C55E" stroke-opacity="0.72" stroke-width="1.3"/>
+    <!-- Specular top rim -->
+    <line x1="676" y1="59" x2="834" y2="59" stroke="#22C55E" stroke-opacity="0.9" stroke-width="1.5"/>
+    <text x="678" y="86" fill="#22C55E" font-size="12.5" font-weight="800" letter-spacing="1.5">04 · VERIFY</text>
+    <text x="678" y="113" fill="#F8FAFC" font-size="17" font-weight="700">Document All</text>
+    <text x="678" y="136" fill="#94A3B8" font-size="13">Reproducible CI</text>
+  </g>
   </g>
 </svg>
