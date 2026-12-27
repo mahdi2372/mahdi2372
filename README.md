@@ -5,10 +5,10 @@
 </div>
 
 <p align="center">
-  <a href="https://mahdi-islam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mahdi--islam.vercel.app-D4AF37?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio" /></a>
-  <a href="https://github.com/mahdi2372?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0B0B10?style=flat-square&logo=github&logoColor=FDE68A" alt="Repositories" /></a>
-  <a href="mailto:mahdiislam237@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-FDE68A?style=flat-square&logo=gmail&logoColor=black" alt="Email" /></a>
-  <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml"><img src="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml/badge.svg" alt="Real-Time Telemetry Sync" /></a>
+  <a href="https://mahdi-islam.vercel.app/"><img src="./assets/btn-portfolio.svg" height="28" alt="Portfolio" /></a>
+  <a href="https://github.com/mahdi2372?tab=repositories"><img src="./assets/btn-repos.svg" height="28" alt="Repositories" /></a>
+  <a href="mailto:mahdiislam237@gmail.com"><img src="./assets/btn-email.svg" height="28" alt="Email" /></a>
+  <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml"><img src="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml/badge.svg" height="24" alt="Real-Time Telemetry Sync" /></a>
 </p>
 
 <p align="center">
