@@ -44,24 +44,24 @@ THEMES = {
         "snake_body": ["#22D3EE", "#06B6D4", "#38BDF8", "#8B5CF6", "#7C3AED", "#6D28D9", "#4C1D95", "#312E81"],
     },
     "royal-gold": {
-        "label": "ROYAL OBSIDIAN GOLD",
-        "bg0": "#070709",
-        "bg1": "#121117",
-        "bg2": "#181620",
-        "border": "#2D2736",
-        "accent": "#F59E0B",
-        "accent2": "#EAB308",
+        "label": "NOIR CHAMPAGNE GOLD",
+        "bg0": "#050507",
+        "bg1": "#0D0C12",
+        "bg2": "#141219",
+        "border": "#2C2720",
+        "accent": "#D4AF37",
+        "accent2": "#F59E0B",
         "highlight": "#FEF08A",
         "levels": {
-            "NONE": ("#14131A", "0.95", "#272530"),
-            "FIRST_QUARTILE": ("#451A03", "0.95", "#B45309"),
-            "SECOND_QUARTILE": ("#B45309", "0.96", "#F59E0B"),
-            "THIRD_QUARTILE": ("#F59E0B", "0.97", "#FDE047"),
-            "FOURTH_QUARTILE": ("#FEF08A", "0.99", "#FFFFFF"),
+            "NONE": ("#121116", "0.95", "#27231D"),
+            "FIRST_QUARTILE": ("#422A08", "0.95", "#92600A"),
+            "SECOND_QUARTILE": ("#92600A", "0.96", "#D4AF37"),
+            "THIRD_QUARTILE": ("#D4AF37", "0.97", "#FDE68A"),
+            "FOURTH_QUARTILE": ("#FEF08A", "0.99", "#FFFBEB"),
         },
         "snake_head": "#FEF08A",
-        "snake_head_stroke": "#FFFFFF",
-        "snake_body": ["#FBBF24", "#F59E0B", "#D97706", "#B45309", "#92400E", "#78350F", "#57240B", "#3B1806"],
+        "snake_head_stroke": "#FFFBEB",
+        "snake_body": ["#FDE047", "#F59E0B", "#D97706", "#B45309", "#92400E", "#78350F", "#57240B", "#3B1806"],
     },
     "emerald-cyber": {
         "label": "EMERALD CYBER",
@@ -506,19 +506,33 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
     langs = metrics["top_langs"]
     total_bytes = max(1, metrics["total_lang_bytes"])
     lang_rows = []
-    palette = ["#38BDF8", "#A78BFA", "#06B6D4", "#22C55E", "#C9FF63"]
-    hud_palette = {
-        "Python": "#38BDF8",
-        "C#": "#A78BFA",
-        "TypeScript": "#60A5FA",
-        "JavaScript": "#FACC15",
-        "Kotlin": "#C084FC",
-        "Java": "#FB923C",
-        "C++": "#F472B6",
-        "C": "#94A3B8",
-        "PowerShell": "#22D3EE",
-        "Rust": "#F97316",
-    }
+    palette = ["#FDE68A", "#D4AF37", "#E5E7EB", "#F59E0B", "#A8A29E"]
+    if theme.get("label") == "NOIR CHAMPAGNE GOLD":
+        hud_palette = {
+            "Kotlin": "#FEF08A",
+            "Python": "#D4AF37",
+            "C#": "#E5E7EB",
+            "TypeScript": "#F59E0B",
+            "JavaScript": "#FDE68A",
+            "Java": "#D97706",
+            "C++": "#D6D3CD",
+            "C": "#A8A29E",
+            "PowerShell": "#B45309",
+            "Rust": "#FBBF24",
+        }
+    else:
+        hud_palette = {
+            "Python": "#38BDF8",
+            "C#": "#A78BFA",
+            "TypeScript": "#60A5FA",
+            "JavaScript": "#FACC15",
+            "Kotlin": "#C084FC",
+            "Java": "#FB923C",
+            "C++": "#F472B6",
+            "C": "#94A3B8",
+            "PowerShell": "#22D3EE",
+            "Rust": "#F97316",
+        }
     for idx, (lname, lsize, _lcolor) in enumerate(langs[:5]):
         pct = (lsize / total_bytes) * 100.0
         bar_w = max(8.0, round(202.0 * pct / 100.0, 1))
@@ -526,7 +540,7 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
         col = hud_palette.get(lname, palette[idx % len(palette)])
         lang_rows.append(f'''
     <text x="498" y="{ry+8}" fill="#E2E8F0" font-size="11.8" font-weight="600">{esc(lname)}</text>
-    <rect x="586" y="{ry}" width="202" height="9" rx="4.5" fill="#0F172A" stroke="{theme['border']}" stroke-width="0.8"/>
+    <rect x="586" y="{ry}" width="202" height="9" rx="4.5" fill="{theme['bg1']}" stroke="{theme['border']}" stroke-width="0.8"/>
     <rect x="586" y="{ry}" width="{bar_w}" height="9" rx="4.5" fill="{esc(col)}">
       <animate attributeName="opacity" values="0.82;1;0.82" keyTimes="0;0.5;1" dur="3.6s" begin="{idx*0.3:.1f}s" repeatCount="indefinite"/>
     </rect>
@@ -580,29 +594,29 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
   </g>
 
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <rect x="29" y="62" width="198" height="68" rx="12" fill="#083344" stroke="{theme['accent']}" stroke-opacity="0.28"/>
+    <rect x="29" y="62" width="198" height="68" rx="12" fill="#2E2008" stroke="{theme['accent']}" stroke-opacity="0.28"/>
     <rect x="26" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="{theme['accent']}" stroke-opacity="0.68" stroke-width="1.2"/>
     <text x="40" y="77" fill="{theme['accent']}" font-size="10.8" font-weight="800" letter-spacing="1.4">CONTRIBUTIONS (1Y)</text>
-    <text x="40" y="102" fill="#F8FAFC" font-size="22" font-weight="800">{total_contribs}</text>
-    <text x="40" y="118" fill="#94A3B8" font-size="11">{commits} commits · {prs} PRs</text>
+    <text x="40" y="102" fill="#F8F5EC" font-size="22" font-weight="800">{total_contribs}</text>
+    <text x="40" y="118" fill="#A6A095" font-size="11">{commits} commits · {prs} PRs</text>
 
-    <rect x="239" y="62" width="198" height="68" rx="12" fill="#2E1065" stroke="{theme['accent2']}" stroke-opacity="0.28"/>
-    <rect x="236" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="{theme['accent2']}" stroke-opacity="0.68" stroke-width="1.2"/>
-    <text x="250" y="77" fill="#A78BFA" font-size="10.8" font-weight="800" letter-spacing="1.4">STREAK &amp; CADENCE</text>
-    <text x="250" y="102" fill="#F8FAFC" font-size="22" font-weight="800">{cur_streak}d <tspan font-size="13" font-weight="600" fill="#94A3B8">/ {best_streak}d best</tspan></text>
-    <text x="250" y="118" fill="#94A3B8" font-size="11">{active_days} active days this year</text>
+    <rect x="239" y="62" width="198" height="68" rx="12" fill="#1F1E24" stroke="#E5E7EB" stroke-opacity="0.25"/>
+    <rect x="236" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="#E5E7EB" stroke-opacity="0.52" stroke-width="1.2"/>
+    <text x="250" y="77" fill="#E5E7EB" font-size="10.8" font-weight="800" letter-spacing="1.4">STREAK &amp; CADENCE</text>
+    <text x="250" y="102" fill="#F8F5EC" font-size="22" font-weight="800">{cur_streak}d <tspan font-size="13" font-weight="600" fill="#A6A095">/ {best_streak}d best</tspan></text>
+    <text x="250" y="118" fill="#A6A095" font-size="11">{active_days} active days this year</text>
 
-    <rect x="449" y="62" width="198" height="68" rx="12" fill="#0C4A6E" stroke="#0EA5E9" stroke-opacity="0.28"/>
-    <rect x="446" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="#0EA5E9" stroke-opacity="0.68" stroke-width="1.2"/>
-    <text x="460" y="77" fill="#38BDF8" font-size="10.8" font-weight="800" letter-spacing="1.4">TOTAL ECOSYSTEM</text>
-    <text x="460" y="102" fill="#F8FAFC" font-size="22" font-weight="800">{total_repos} <tspan font-size="13" font-weight="600" fill="#94A3B8">repos</tspan></text>
-    <text x="460" y="118" fill="#94A3B8" font-size="11">{pub_repos} public · {priv_repos} private</text>
+    <rect x="449" y="62" width="198" height="68" rx="12" fill="#3B2305" stroke="{theme['accent2']}" stroke-opacity="0.28"/>
+    <rect x="446" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="{theme['accent2']}" stroke-opacity="0.68" stroke-width="1.2"/>
+    <text x="460" y="77" fill="{theme['accent2']}" font-size="10.8" font-weight="800" letter-spacing="1.4">TOTAL ECOSYSTEM</text>
+    <text x="460" y="102" fill="#F8F5EC" font-size="22" font-weight="800">{total_repos} <tspan font-size="13" font-weight="600" fill="#A6A095">repos</tspan></text>
+    <text x="460" y="118" fill="#A6A095" font-size="11">{pub_repos} public · {priv_repos} private</text>
 
-    <rect x="659" y="62" width="198" height="68" rx="12" fill="#052E16" stroke="#22C55E" stroke-opacity="0.28"/>
-    <rect x="656" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="#22C55E" stroke-opacity="0.68" stroke-width="1.2"/>
-    <text x="670" y="77" fill="#22C55E" font-size="10.8" font-weight="800" letter-spacing="1.4">LATEST RELEASE</text>
+    <rect x="659" y="62" width="198" height="68" rx="12" fill="#2E2008" stroke="{theme['highlight']}" stroke-opacity="0.28"/>
+    <rect x="656" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="{theme['highlight']}" stroke-opacity="0.68" stroke-width="1.2"/>
+    <text x="670" y="77" fill="{theme['highlight']}" font-size="10.8" font-weight="800" letter-spacing="1.4">LATEST RELEASE</text>
     <text x="670" y="102" fill="{theme['highlight']}" font-size="20" font-weight="800">{latest_tag}</text>
-    <text x="670" y="118" fill="#94A3B8" font-size="11">{latest_repo} · {latest_date}</text>
+    <text x="670" y="118" fill="#A6A095" font-size="11">{latest_repo} · {latest_date}</text>
   </g>
 
   <g font-family="Inter, Segoe UI, Arial, sans-serif">

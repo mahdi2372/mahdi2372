@@ -5,9 +5,9 @@
 </div>
 
 <p align="center">
-  <a href="https://mahdi-islam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mahdi--islam.vercel.app-06B6D4?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/mahdi2372?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0F172A?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
-  <a href="mailto:mahdiislam237@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-22C55E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mahdi-islam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mahdi--islam.vercel.app-D4AF37?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://github.com/mahdi2372?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0B0B10?style=flat-square&logo=github&logoColor=FDE68A" alt="Repositories" /></a>
+  <a href="mailto:mahdiislam237@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-FDE68A?style=flat-square&logo=gmail&logoColor=black" alt="Email" /></a>
   <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml"><img src="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml/badge.svg" alt="Real-Time Telemetry Sync" /></a>
 </p>
 
@@ -44,7 +44,7 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 <br />
 
 <div align="center">
-  <img src="./assets/snake-premium.svg" width="100%" alt="Animated Premium Obsidian Aurora Contribution Snake Game eating real 365-day GitHub contributions" />
+  <img src="./assets/snake-premium.svg" width="100%" alt="Animated Noir Champagne Gold Contribution Snake Game eating real 365-day GitHub contributions" />
 </div>
 
 <!-- LIVE_SNAPSHOT_START -->
