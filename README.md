@@ -54,7 +54,7 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 </p>
 
 <details>
-  <summary><b>📡 Live Ecosystem Snapshot &amp; Release Feed</b> <sub>(24 public · 60 private [live API] · auto-updated every 6h)</sub></summary>
+  <summary><b>📡 Live Ecosystem Snapshot &amp; Release Feed</b> <sub>(24 public · 60 private [verified baseline] · auto-updated every 6h)</sub></summary>
 
 | Public Showcase Repo | Language | Latest Release | Last Pushed |
 | --- | --- | --- | --- |
