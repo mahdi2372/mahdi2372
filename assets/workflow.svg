@@ -1,0 +1,58 @@
+<svg width="880" height="176" viewBox="0 0 880 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">Engineering Workflow</title>
+  <desc id="wf-desc">Four-stage engineering workflow: Analyze, Design, Build, and Verify.</desc>
+  <defs>
+    <clipPath id="wfClip">
+      <rect x="1" y="1" width="878" height="174" rx="16"/>
+    </clipPath>
+    <linearGradient id="wfBg" x1="0" y1="0" x2="880" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090D16"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <pattern id="wfGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#wfClip)">
+    <rect width="880" height="176" fill="url(#wfBg)"/>
+    <rect width="880" height="176" fill="url(#wfGrid)"/>
+  </g>
+  <rect x="1" y="1" width="878" height="174" rx="16" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="32" y="38" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2.5">ENGINEERING WORKFLOW</text>
+
+  <path d="M222 104H237M432 104H447M642 104H657" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  <path d="M233 99L239 104L233 109M443 99L449 104L443 109M653 99L659 104L653 109" stroke="#06B6D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g transform="translate(32 58)">
+      <rect width="186" height="92" rx="12" fill="#0B1220" stroke="#06B6D4" stroke-opacity="0.7"/>
+      <text x="16" y="28" fill="#06B6D4" font-size="12.5" font-weight="800" letter-spacing="1.5">01 · ANALYZE</text>
+      <text x="16" y="55" fill="#F8FAFC" font-size="17" font-weight="700">Define Scope</text>
+      <text x="16" y="77" fill="#94A3B8" font-size="13">Evidence first</text>
+    </g>
+
+    <g transform="translate(242 58)">
+      <rect width="186" height="92" rx="12" fill="#0B1220" stroke="#8B5CF6" stroke-opacity="0.7"/>
+      <text x="16" y="28" fill="#A78BFA" font-size="12.5" font-weight="800" letter-spacing="1.5">02 · DESIGN</text>
+      <text x="16" y="55" fill="#F8FAFC" font-size="17" font-weight="700">Pick Stack</text>
+      <text x="16" y="77" fill="#94A3B8" font-size="13">Least privilege</text>
+    </g>
+
+    <g transform="translate(452 58)">
+      <rect width="186" height="92" rx="12" fill="#0B1220" stroke="#0EA5E9" stroke-opacity="0.7"/>
+      <text x="16" y="28" fill="#38BDF8" font-size="12.5" font-weight="800" letter-spacing="1.5">03 · BUILD</text>
+      <text x="16" y="55" fill="#F8FAFC" font-size="17" font-weight="700">Ship Quality</text>
+      <text x="16" y="77" fill="#94A3B8" font-size="13">Tested &amp; clean</text>
+    </g>
+
+    <g transform="translate(662 58)">
+      <rect width="186" height="92" rx="12" fill="#0B1220" stroke="#22C55E" stroke-opacity="0.7"/>
+      <text x="16" y="28" fill="#22C55E" font-size="12.5" font-weight="800" letter-spacing="1.5">04 · VERIFY</text>
+      <text x="16" y="55" fill="#F8FAFC" font-size="17" font-weight="700">Document All</text>
+      <text x="16" y="77" fill="#94A3B8" font-size="13">Reproducible CI</text>
+    </g>
+  </g>
+</svg>

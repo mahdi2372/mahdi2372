@@ -1,26 +1,34 @@
-<svg width="1600" height="180" viewBox="0 0 1600 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Mahdi profile footer</title>
-  <desc id="desc">A minimal dark footer with a cyan and violet engineering signature.</desc>
+<svg width="880" height="104" viewBox="0 0 880 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ft-title ft-desc">
+  <title id="ft-title">MD Mahdi Islam profile footer</title>
+  <desc id="ft-desc">Closing banner reading Design with clarity, ship responsibly.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="180" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#020617"/>
-      <stop offset="0.52" stop-color="#111827"/>
-      <stop offset="1" stop-color="#020617"/>
+    <clipPath id="ftClip">
+      <rect x="1" y="1" width="878" height="102" rx="16"/>
+    </clipPath>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="880" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090D16"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#090D16"/>
     </linearGradient>
-    <linearGradient id="line" x1="120" y1="80" x2="1480" y2="80" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ftLine" x1="48" y1="40" x2="832" y2="40" gradientUnits="userSpaceOnUse">
       <stop stop-color="#06B6D4" stop-opacity="0"/>
-      <stop offset="0.18" stop-color="#06B6D4"/>
-      <stop offset="0.5" stop-color="#7C3AED"/>
-      <stop offset="0.82" stop-color="#22C55E"/>
+      <stop offset="0.2" stop-color="#06B6D4"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="0.8" stop-color="#22C55E"/>
       <stop offset="1" stop-color="#22C55E" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" stroke="#94A3B8" stroke-opacity="0.06"/>
+    <pattern id="ftGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.06"/>
     </pattern>
   </defs>
-  <rect width="1600" height="180" rx="24" fill="url(#bg)"/>
-  <rect width="1600" height="180" rx="24" fill="url(#grid)"/>
-  <path d="M90 80H1510" stroke="url(#line)" stroke-width="2"/>
-  <circle cx="800" cy="80" r="7" fill="#06B6D4"/>
-  <text x="800" y="125" text-anchor="middle" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="4">BUILD WITH PRECISION • SHIP WITH PURPOSE</text>
+
+  <g clip-path="url(#ftClip)">
+    <rect width="880" height="104" fill="url(#ftBg)"/>
+    <rect width="880" height="104" fill="url(#ftGrid)"/>
+  </g>
+  <rect x="1" y="1" width="878" height="102" rx="16" stroke="#1E293B" stroke-width="1.5"/>
+
+  <path d="M48 40H832" stroke="url(#ftLine)" stroke-width="2"/>
+  <circle cx="440" cy="40" r="5" fill="#06B6D4"/>
+  <text x="440" y="74" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3">DESIGN WITH CLARITY&#160;&#160;•&#160;&#160;SHIP RESPONSIBLY</text>
 </svg>
