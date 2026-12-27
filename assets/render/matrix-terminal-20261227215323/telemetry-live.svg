@@ -73,10 +73,10 @@
 
     <rect x="436" y="19" width="206" height="24" rx="12" fill="#041007" stroke="#22C55E" stroke-opacity="0.55"/>
     <circle cx="450" cy="31" r="3.5" fill="#22C55E"/>
-    <text x="460" y="35" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PORTFOLIO: 200 OK · 125ms</text>
+    <text x="460" y="35" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PORTFOLIO: 200 OK · 190ms</text>
 
     <rect x="652" y="19" width="202" height="24" rx="12" fill="#041007" stroke="#12381E"/>
-    <text x="753" y="35" text-anchor="middle" fill="#5E9A74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SYNC: 2026-12-28 00:03 BDT</text>
+    <text x="753" y="35" text-anchor="middle" fill="#5E9A74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SYNC: 2026-12-28 03:53 BDT</text>
   </g>
 
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
@@ -127,37 +127,37 @@
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <rect x="482" y="140" width="372" height="144" rx="12" fill="#020804" fill-opacity="0.88" stroke="#12381E" stroke-width="1.2"/>
     <text x="498" y="162" fill="#A7F3D0" font-size="11.5" font-weight="800" letter-spacing="1.4">VERIFIED CODE FOOTPRINT</text>
-    <text x="838" y="162" text-anchor="end" fill="#5E9A74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">4.49 MB analyzed</text>
+    <text x="838" y="162" text-anchor="end" fill="#5E9A74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">4.56 MB analyzed</text>
     
     <text x="498" y="187" fill="#ECFDF5" font-size="11.8" font-weight="600">Kotlin</text>
     <rect x="586" y="179" width="202" height="9" rx="4.5" fill="#051209" stroke="#12381E" stroke-width="0.8"/>
-    <rect x="586" y="179" width="61.3" height="9" rx="4.5" fill="#4ADE80">
+    <rect x="586" y="179" width="60.4" height="9" rx="4.5" fill="#4ADE80">
       <animate attributeName="opacity" values="0.82;1;0.82" keyTimes="0;0.5;1" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
     </rect>
-    <text x="838" y="187" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">30.4%</text>
+    <text x="838" y="187" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">29.9%</text>
     <text x="498" y="207" fill="#ECFDF5" font-size="11.8" font-weight="600">Python</text>
     <rect x="586" y="199" width="202" height="9" rx="4.5" fill="#051209" stroke="#12381E" stroke-width="0.8"/>
-    <rect x="586" y="199" width="42.2" height="9" rx="4.5" fill="#22C55E">
+    <rect x="586" y="199" width="44.6" height="9" rx="4.5" fill="#22C55E">
       <animate attributeName="opacity" values="0.82;1;0.82" keyTimes="0;0.5;1" dur="3.6s" begin="0.3s" repeatCount="indefinite"/>
     </rect>
-    <text x="838" y="207" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">20.9%</text>
+    <text x="838" y="207" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">22.1%</text>
     <text x="498" y="227" fill="#ECFDF5" font-size="11.8" font-weight="600">C#</text>
     <rect x="586" y="219" width="202" height="9" rx="4.5" fill="#051209" stroke="#12381E" stroke-width="0.8"/>
-    <rect x="586" y="219" width="30.3" height="9" rx="4.5" fill="#BBF7D0">
+    <rect x="586" y="219" width="29.8" height="9" rx="4.5" fill="#BBF7D0">
       <animate attributeName="opacity" values="0.82;1;0.82" keyTimes="0;0.5;1" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
     </rect>
-    <text x="838" y="227" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">15.0%</text>
+    <text x="838" y="227" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">14.8%</text>
     <text x="498" y="247" fill="#ECFDF5" font-size="11.8" font-weight="600">TypeScript</text>
     <rect x="586" y="239" width="202" height="9" rx="4.5" fill="#051209" stroke="#12381E" stroke-width="0.8"/>
-    <rect x="586" y="239" width="17.7" height="9" rx="4.5" fill="#10B981">
+    <rect x="586" y="239" width="17.4" height="9" rx="4.5" fill="#10B981">
       <animate attributeName="opacity" values="0.82;1;0.82" keyTimes="0;0.5;1" dur="3.6s" begin="0.9s" repeatCount="indefinite"/>
     </rect>
-    <text x="838" y="247" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">8.7%</text>
+    <text x="838" y="247" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">8.6%</text>
     <text x="498" y="267" fill="#ECFDF5" font-size="11.8" font-weight="600">JavaScript</text>
     <rect x="586" y="259" width="202" height="9" rx="4.5" fill="#051209" stroke="#12381E" stroke-width="0.8"/>
-    <rect x="586" y="259" width="14.7" height="9" rx="4.5" fill="#86EFAC">
+    <rect x="586" y="259" width="14.5" height="9" rx="4.5" fill="#86EFAC">
       <animate attributeName="opacity" values="0.82;1;0.82" keyTimes="0;0.5;1" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
     </rect>
-    <text x="838" y="267" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">7.3%</text>
+    <text x="838" y="267" text-anchor="end" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">7.2%</text>
   </g>
 </svg>
