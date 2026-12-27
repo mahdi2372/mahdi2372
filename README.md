@@ -35,15 +35,21 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 ---
 
-## Live Telemetry
+## Live Telemetry & Contribution Snake
 
 <div align="center">
   <img src="./assets/telemetry-live.svg" width="100%" alt="Real-Time GitHub Telemetry HUD, 20-Week Contribution Matrix, and Verified Code Footprint" />
 </div>
 
+<br />
+
+<div align="center">
+  <img src="./assets/snake-premium.svg" width="100%" alt="Animated Premium Obsidian Aurora Contribution Snake Game eating real 365-day GitHub contributions" />
+</div>
+
 <!-- LIVE_SNAPSHOT_START -->
 <p align="center">
-  <sub>🟢 <b>Live Telemetry Synced:</b> <code>2026-12-27 20:40 BDT</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>365d Contributions:</b> <code>163</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
+  <sub>🟢 <b>Live Telemetry Synced:</b> <code>2026-12-27 20:43 BDT</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>365d Contributions:</b> <code>163</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
 </p>
 
 <details>
@@ -116,10 +122,10 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 <details>
   <summary><b>⚙️ How This Real-Time Profile Engine Works</b></summary>
 
-- **Zero third-party downtime:** Custom Python renderer (`scripts/update_telemetry.py`) generates local animated 3D glassmorphic SVGs served directly from GitHub.
-- **Live data sources:** Queries GitHub GraphQL (`contributionsCollection`, 20-week heatmap, original-repo language bytes, showcase releases) and checks live portfolio uptime (`mahdi-islam.vercel.app`).
+- **Zero third-party downtime:** Custom Python renderer (`scripts/update_telemetry.py`) generates local animated 3D glassmorphic SVGs (`telemetry-live.svg` + `snake-premium.svg`) served directly from GitHub.
+- **Live data sources:** Queries GitHub GraphQL (`contributionsCollection`, 52-week shortest-path snake grid, original-repo language bytes, showcase releases) and checks live portfolio uptime (`mahdi-islam.vercel.app`).
 - **Automated sync:** `.github/workflows/update-profile.yml` runs on a 6-hour cron schedule, on config/script updates, and via manual dispatch (`workflow_dispatch`).
-- **Configurable:** Exclude noisy/non-original repos and tune showcase repositories in `profile.config.json`.
+- **Themeable & Configurable:** Switch themes (`obsidian-aurora`, `royal-gold`, `emerald-cyber`), exclude noisy repos, and tune showcase repositories in `profile.config.json`.
 
 </details>
 
