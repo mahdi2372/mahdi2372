@@ -85,7 +85,7 @@ THEMES = {
     },
 }
 
-GRAPHQL_QUERY = """
+PUBLIC_QUERY = """
 query($login: String!) {
   user(login: $login) {
     login
@@ -140,16 +140,40 @@ query($login: String!) {
 }
 """
 
+PRIVATE_QUERY = """
+query($login: String!) {
+  user(login: $login) {
+    repositories(first: 100, privacy: PRIVATE, ownerAffiliations: OWNER, isFork: false, orderBy: {field: PUSHED_AT, direction: DESC}) {
+      totalCount
+      nodes {
+        name
+        isArchived
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges {
+            size
+            node { name color }
+          }
+        }
+      }
+    }
+  }
+}
+"""
 
-def get_token() -> str:
-    for env_key in ("GH_PROFILE_TOKEN", "GITHUB_TOKEN", "GH_TOKEN"):
-        val = os.environ.get(env_key, "").strip()
-        if val:
-            return val
+
+def get_tokens() -> tuple[str, str]:
+    """Return (primary_token, private_capable_token)."""
+    profile_pat = os.environ.get("GH_PROFILE_TOKEN", "").strip()
+    if profile_pat:
+        return profile_pat, profile_pat
+    gh_env = os.environ.get("GITHUB_TOKEN", "").strip() or os.environ.get("GH_TOKEN", "").strip()
+    if gh_env:
+        return gh_env, ""
     try:
-        return subprocess.check_output(["gh", "auth", "token"], text=True).strip()
+        cli_tok = subprocess.check_output(["gh", "auth", "token"], text=True).strip()
+        return cli_tok, cli_tok
     except Exception:
-        return ""
+        return "", ""
 
 
 def http_json(url: str, token: str, payload: dict | None = None) -> dict:
@@ -263,7 +287,6 @@ def build_snake_cycle(cols: int, active_coords: set[tuple[int, int]]) -> list[tu
             remaining.discard(cur)
 
     if not remaining:
-        # Patrol perimeter smoothly if zero contributions exist
         for w in range(1, cols):
             walk_to((w, 3))
         walk_to((cols - 1, 5))
@@ -278,7 +301,6 @@ def build_snake_cycle(cols: int, active_coords: set[tuple[int, int]]) -> list[tu
             )
             walk_to(nxt)
 
-        # Return smoothly along bottom lane to an immediate neighbor of start (0, 3)
         if cur != (0, 4):
             if cur[0] > 0 and cur[1] != 6:
                 walk_to((cur[0], 6))
@@ -309,7 +331,6 @@ def render_snake_svg(weeks: list[dict], total_contribs: int, theme: dict) -> str
     T = len(cycle)
     dur = round(max(15.0, min(32.0, T * 0.16)), 2)
 
-    # First step at which head reaches each cell
     first_visit: dict[tuple[int, int], int] = {}
     for step_idx, pos in enumerate(cycle):
         if pos not in first_visit:
@@ -317,7 +338,6 @@ def render_snake_svg(weeks: list[dict], total_contribs: int, theme: dict) -> str
 
     key_times = ";".join(f"{i / T:.4f}" for i in range(T + 1))
 
-    # Render active glowing contribution blocks that disappear when eaten, then respawn at cycle end
     lv_map = theme["levels"]
     none_fill, _, none_stroke = lv_map["NONE"]
     blocks_svg = []
@@ -344,7 +364,6 @@ def render_snake_svg(weeks: list[dict], total_contribs: int, theme: dict) -> str
             f'fill="{fill}" fill-opacity="{fop}" stroke="{stroke}" stroke-opacity="0.45" stroke-width="0.7">{anim}</rect>'
         )
 
-    # Render 9 snake segments (tail -> head so head stays on top)
     seg_specs = [
         (12.6, -0.55, 4.0, theme["snake_head"], theme["snake_head_stroke"], 1.0, True),
         (11.4, 0.05, 3.5, theme["snake_body"][0], "#FFFFFF", 0.96, False),
@@ -374,7 +393,6 @@ def render_snake_svg(weeks: list[dict], total_contribs: int, theme: dict) -> str
             f'</rect>'
         )
 
-    # Center grid horizontally inside [24, 856]
     gx = round(24 + (832 - grid_w) / 2, 1)
     gy = 70
     legend_colors = [lv_map[k][0] for k in ("NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE")]
@@ -414,7 +432,6 @@ def render_snake_svg(weeks: list[dict], total_contribs: int, theme: dict) -> str
   </g>
   <rect x="1" y="1" width="878" height="216" rx="16" stroke="{theme['border']}" stroke-width="1.5"/>
 
-  <!-- Top Arcade HUD Header -->
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <circle cx="33" cy="29" r="4.5" fill="{theme['highlight']}" filter="url(#snkGlow)"/>
     <text x="47" y="34" fill="#F8FAFC" font-size="13.5" font-weight="800" letter-spacing="2">CONTRIBUTION SNAKE</text>
@@ -426,19 +443,16 @@ def render_snake_svg(weeks: list[dict], total_contribs: int, theme: dict) -> str
     <text x="756" y="33" text-anchor="middle" fill="{theme['highlight']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">THEME: {esc(theme['label'])}</text>
   </g>
 
-  <!-- 3D Glass Arcade Board Frame -->
   <rect x="27" y="56" width="832" height="136" rx="14" fill="{theme['bg0']}" stroke="{theme['border']}"/>
   <rect x="24" y="52" width="832" height="136" rx="14" fill="{theme['bg0']}" fill-opacity="0.96" stroke="url(#snkRim)" stroke-width="1.3"/>
   <line x1="42" y1="53" x2="838" y2="53" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
 
-  <!-- 52-Week Contribution Grid + Animated Snake -->
   <g transform="translate({gx} {gy})">
     <rect x="0" y="0" width="{grid_w}" height="{grid_h}" fill="url(#emptyCells)"/>
     {"".join(blocks_svg)}
     {"".join(snake_svg)}
   </g>
 
-  <!-- Bottom Footer Legend -->
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <text x="28" y="205" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">365-DAY LIVE GRID  //  SHORTEST-PATH SOLVER ({T} STEPS · {dur:.1f}s LOOP)</text>
 
@@ -469,9 +483,9 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
     cur_streak = metrics["cur_streak"]
     best_streak = metrics["best_streak"]
     active_days = metrics["active_days"]
+    total_repos = metrics["total_repos"]
     pub_repos = metrics["pub_repos"]
-    total_releases = metrics["total_releases"]
-    total_stars = metrics["total_stars"]
+    priv_repos = metrics["priv_repos"]
     latest_tag = esc(metrics["latest_tag"])
     latest_repo = esc(metrics["latest_repo"])
     latest_date = esc(metrics["latest_date"])
@@ -496,13 +510,14 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
     hud_palette = {
         "Python": "#38BDF8",
         "C#": "#A78BFA",
-        "JavaScript": "#FACC15",
         "TypeScript": "#60A5FA",
+        "JavaScript": "#FACC15",
+        "Kotlin": "#C084FC",
         "Java": "#FB923C",
         "C++": "#F472B6",
         "C": "#94A3B8",
         "PowerShell": "#22D3EE",
-        "Kotlin": "#C084FC",
+        "Rust": "#F97316",
     }
     for idx, (lname, lsize, _lcolor) in enumerate(langs[:5]):
         pct = (lsize / total_bytes) * 100.0
@@ -518,10 +533,11 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
     <text x="838" y="{ry+8}" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">{pct:.1f}%</text>''')
 
     legend_colors = [level_colors[k][0] for k in ("NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE")]
+    footprint_label = "VERIFIED CODE FOOTPRINT" if (metrics["private_langs_live"] or metrics["private_langs_fallback"]) else "PUBLIC CODE FOOTPRINT"
 
     return f'''<svg width="880" height="304" viewBox="0 0 880 304" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tm-title tm-desc">
   <title id="tm-title">Real-Time GitHub &amp; Portfolio Telemetry</title>
-  <desc id="tm-desc">Live metrics synced via GitHub Actions: {total_contribs} contributions, {cur_streak} day streak, {pub_repos} public repos, portfolio {port_status}.</desc>
+  <desc id="tm-desc">Live metrics: {total_contribs} contributions, {cur_streak} day streak, {total_repos} total repos ({pub_repos} public, {priv_repos} private), portfolio {port_status}.</desc>
   <defs>
     <clipPath id="tmClip">
       <rect x="1" y="1" width="878" height="302" rx="16"/>
@@ -547,7 +563,6 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
   </g>
   <rect x="1" y="1" width="878" height="302" rx="16" stroke="{theme['border']}" stroke-width="1.5"/>
 
-  <!-- Header & Live Sync Pills -->
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <circle cx="33" cy="31" r="4.5" fill="#22C55E"/>
     <circle cx="33" cy="31" r="4.5" fill="none" stroke="#22C55E" stroke-width="1.4">
@@ -564,7 +579,6 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
     <text x="753" y="35" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SYNC: {sync_str} {tz_label}</text>
   </g>
 
-  <!-- 4 Elevated 3D Glass KPI Cards -->
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <rect x="29" y="62" width="198" height="68" rx="12" fill="#083344" stroke="{theme['accent']}" stroke-opacity="0.28"/>
     <rect x="26" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="{theme['accent']}" stroke-opacity="0.68" stroke-width="1.2"/>
@@ -580,9 +594,9 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
 
     <rect x="449" y="62" width="198" height="68" rx="12" fill="#0C4A6E" stroke="#0EA5E9" stroke-opacity="0.28"/>
     <rect x="446" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="#0EA5E9" stroke-opacity="0.68" stroke-width="1.2"/>
-    <text x="460" y="77" fill="#38BDF8" font-size="10.8" font-weight="800" letter-spacing="1.4">PUBLIC ECOSYSTEM</text>
-    <text x="460" y="102" fill="#F8FAFC" font-size="22" font-weight="800">{pub_repos} <tspan font-size="13" font-weight="600" fill="#94A3B8">repos</tspan></text>
-    <text x="460" y="118" fill="#94A3B8" font-size="11">{total_releases} showcase releases · {total_stars}★</text>
+    <text x="460" y="77" fill="#38BDF8" font-size="10.8" font-weight="800" letter-spacing="1.4">TOTAL ECOSYSTEM</text>
+    <text x="460" y="102" fill="#F8FAFC" font-size="22" font-weight="800">{total_repos} <tspan font-size="13" font-weight="600" fill="#94A3B8">repos</tspan></text>
+    <text x="460" y="118" fill="#94A3B8" font-size="11">{pub_repos} public · {priv_repos} private</text>
 
     <rect x="659" y="62" width="198" height="68" rx="12" fill="#052E16" stroke="#22C55E" stroke-opacity="0.28"/>
     <rect x="656" y="58" width="198" height="68" rx="12" fill="{theme['bg1']}" stroke="#22C55E" stroke-opacity="0.68" stroke-width="1.2"/>
@@ -591,7 +605,6 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
     <text x="670" y="118" fill="#94A3B8" font-size="11">{latest_repo} · {latest_date}</text>
   </g>
 
-  <!-- Bottom Left: 20-Week Glowing Activity Matrix -->
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <rect x="26" y="140" width="442" height="144" rx="12" fill="{theme['bg0']}" stroke="{theme['border']}" stroke-width="1.2"/>
     <text x="42" y="162" fill="#CBD5E1" font-size="11.5" font-weight="800" letter-spacing="1.4">ACTIVITY MATRIX (20W)</text>
@@ -611,10 +624,9 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
     </rect>
   </g>
 
-  <!-- Bottom Right: Verified Code Footprint -->
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <rect x="482" y="140" width="372" height="144" rx="12" fill="{theme['bg0']}" stroke="{theme['border']}" stroke-width="1.2"/>
-    <text x="498" y="162" fill="#CBD5E1" font-size="11.5" font-weight="800" letter-spacing="1.4">ORIGINAL CODE FOOTPRINT</text>
+    <text x="498" y="162" fill="#CBD5E1" font-size="11.5" font-weight="800" letter-spacing="1.4">{footprint_label}</text>
     <text x="838" y="162" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">{esc(format_bytes(total_bytes))} analyzed</text>
     {"".join(lang_rows)}
   </g>
@@ -622,57 +634,79 @@ def render_telemetry_svg(metrics: dict, theme: dict) -> str:
 '''
 
 
-def update_readme_snapshot(metrics: dict) -> None:
+def update_readme_snapshot(metrics: dict, cfg: dict) -> None:
     readme = README_PATH.read_text(encoding="utf-8")
+
+    # 1. Update Live Telemetry & Showcase Snapshot
     start_marker = "<!-- LIVE_SNAPSHOT_START -->"
     end_marker = "<!-- LIVE_SNAPSHOT_END -->"
-    if start_marker not in readme or end_marker not in readme:
-        return
-
-    rows = []
-    for rel in metrics["showcase_details"]:
-        tag = rel["tag"] or "main"
-        pushed = rel["pushed"][:10] if rel["pushed"] else "-"
-        rows.append(
-            f"| **[{rel['name']}]({rel['url']})** | `{rel['lang']}` | `{tag}` | `{pushed}` |"
+    if start_marker in readme and end_marker in readme:
+        rows = []
+        for rel in metrics["showcase_details"]:
+            tag = rel["tag"] or "main"
+            pushed = rel["pushed"][:10] if rel["pushed"] else "-"
+            rows.append(
+                f"| **[{rel['name']}]({rel['url']})** | `{rel['lang']}` | `{tag}` | `{pushed}` |"
+            )
+        table = "\n".join([
+            "| Public Showcase Repo | Language | Latest Release | Last Pushed |",
+            "| --- | --- | --- | --- |",
+            *rows,
+        ])
+        priv_mode = "live API" if metrics["private_live"] else "verified baseline"
+        snapshot_block = (
+            f"{start_marker}\n"
+            f"<p align=\"center\">\n"
+            f"  <sub>🟢 <b>Live Synced:</b> <code>{metrics['sync_str']} {metrics['tz_label']}</code> · "
+            f"<b>Repos:</b> <code>{metrics['total_repos']} ({metrics['pub_repos']} pub · {metrics['priv_repos']} priv)</code> · "
+            f"<b>Portfolio:</b> <code>{metrics['port_status']}</code> · "
+            f"<b>Latest Ship:</b> <a href=\"{metrics['latest_url']}\"><code>{metrics['latest_repo']} {metrics['latest_tag']}</code></a></sub>\n"
+            f"</p>\n\n"
+            f"<details>\n"
+            f"  <summary><b>📡 Live Ecosystem Snapshot &amp; Release Feed</b> <sub>({metrics['pub_repos']} public · {metrics['priv_repos']} private [{priv_mode}] · auto-updated every 6h)</sub></summary>\n\n"
+            f"{table}\n\n"
+            f"</details>\n"
+            f"{end_marker}"
         )
-    table = "\n".join([
-        "| Showcase Repo | Language | Latest Release | Last Pushed |",
-        "| --- | --- | --- | --- |",
-        *rows,
-    ])
-    snapshot_block = (
-        f"{start_marker}\n"
-        f"<p align=\"center\">\n"
-        f"  <sub>🟢 <b>Live Telemetry Synced:</b> <code>{metrics['sync_str']} {metrics['tz_label']}</code> · "
-        f"<b>Portfolio:</b> <code>{metrics['port_status']}</code> · "
-        f"<b>365d Contributions:</b> <code>{metrics['total_contribs']}</code> · "
-        f"<b>Latest Ship:</b> <a href=\"{metrics['latest_url']}\"><code>{metrics['latest_repo']} {metrics['latest_tag']}</code></a></sub>\n"
-        f"</p>\n\n"
-        f"<details>\n"
-        f"  <summary><b>📡 Live Showcase Telemetry &amp; Release Feed</b> <sub>(auto-updated by GitHub Actions every 6h)</sub></summary>\n\n"
-        f"{table}\n\n"
-        f"</details>\n"
-        f"{end_marker}"
-    )
+        pattern = re.compile(re.escape(start_marker) + r".*?" + re.escape(end_marker), flags=re.DOTALL)
+        readme = pattern.sub(snapshot_block, readme)
 
-    pattern = re.compile(
-        re.escape(start_marker) + r".*?" + re.escape(end_marker),
-        flags=re.DOTALL,
-    )
-    README_PATH.write_text(pattern.sub(snapshot_block, readme), encoding="utf-8")
+    # 2. Update Private R&D Showcase from profile.config.json
+    p_start = "<!-- PRIVATE_SHOWCASE_START -->"
+    p_end = "<!-- PRIVATE_SHOWCASE_END -->"
+    if p_start in readme and p_end in readme:
+        prows = []
+        for item in cfg.get("private_showcase", []):
+            access = (
+                f"[{item['link_label']}]({item['link_url']})"
+                if item.get("link_url")
+                else f"`{item.get('link_label', 'Closed Source')}`"
+            )
+            prows.append(
+                f"| **`{item['name']}`** | {item['focus']} | `{item['stack']}` | {access} |"
+            )
+        ptable = "\n".join([
+            "| Private Project | Focus | Stack | Access / Distribution |",
+            "| --- | --- | --- | --- |",
+            *prows,
+        ])
+        pblock = f"{p_start}\n{ptable}\n{p_end}"
+        ppattern = re.compile(re.escape(p_start) + r".*?" + re.escape(p_end), flags=re.DOTALL)
+        readme = ppattern.sub(pblock, readme)
+
+    README_PATH.write_text(readme, encoding="utf-8")
 
 
 def main() -> None:
     cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     theme = THEMES.get(cfg.get("theme", "obsidian-aurora"), THEMES["obsidian-aurora"])
     login = cfg["username"]
-    token = get_token()
+    primary_tok, priv_tok = get_tokens()
 
     res = http_json(
         "https://api.github.com/graphql",
-        token,
-        {"query": GRAPHQL_QUERY, "variables": {"login": login}},
+        primary_tok,
+        {"query": GRAPHQL_QUERY if "GRAPHQL_QUERY" in globals() else PUBLIC_QUERY, "variables": {"login": login}},
     )
     user = res["data"]["user"]
     cc = user["contributionsCollection"]
@@ -685,6 +719,7 @@ def main() -> None:
     recent_weeks = all_weeks[-weeks_n:]
 
     exclude = set(cfg.get("exclude_repos_from_langs", []))
+    priv_lang_allow = set(cfg.get("include_private_repos_in_langs", []))
     showcase_order = cfg.get("showcase_repos", [])
     showcase_set = set(showcase_order)
 
@@ -727,6 +762,44 @@ def main() -> None:
                     "url": rel_url,
                 }
 
+    # Optional private repo live fetch when GH_PROFILE_TOKEN (or local PAT) is available
+    priv_repos = int(cfg.get("private_repos_fallback", 0))
+    private_live = False
+    private_langs_live = False
+    private_langs_fallback = False
+    if priv_tok:
+        try:
+            pres = http_json(
+                "https://api.github.com/graphql",
+                priv_tok,
+                {"query": PRIVATE_QUERY, "variables": {"login": login}},
+            )
+            pnodes_obj = pres.get("data", {}).get("user", {}).get("repositories")
+            if pnodes_obj and "totalCount" in pnodes_obj:
+                priv_repos = int(pnodes_obj["totalCount"])
+                private_live = True
+                for pr in pnodes_obj.get("nodes", []):
+                    if not pr["isArchived"] and pr["name"] in priv_lang_allow:
+                        for edge in pr["languages"]["edges"]:
+                            lname = edge["node"]["name"]
+                            lcolor = edge["node"]["color"]
+                            if lname not in lang_totals:
+                                lang_totals[lname] = [0, lcolor]
+                            lang_totals[lname][0] += edge["size"]
+                        private_langs_live = True
+        except Exception:
+            pass
+
+    if not private_langs_live and cfg.get("private_lang_bytes_fallback"):
+        for lname, lbytes in cfg["private_lang_bytes_fallback"].items():
+            if lname not in lang_totals:
+                lang_totals[lname] = [0, None]
+            lang_totals[lname][0] += int(lbytes)
+        private_langs_fallback = True
+
+    pub_repos = int(user["repositories"]["totalCount"])
+    total_repos = pub_repos + priv_repos
+
     sorted_langs = sorted(
         [(k, v[0], v[1]) for k, v in lang_totals.items()],
         key=lambda x: -x[1],
@@ -759,7 +832,12 @@ def main() -> None:
         "cur_streak": cur_streak,
         "best_streak": best_streak,
         "active_days": active_days,
-        "pub_repos": user["repositories"]["totalCount"],
+        "total_repos": total_repos,
+        "pub_repos": pub_repos,
+        "priv_repos": priv_repos,
+        "private_live": private_live,
+        "private_langs_live": private_langs_live,
+        "private_langs_fallback": private_langs_fallback,
         "total_releases": total_showcase_releases,
         "total_stars": total_stars,
         "latest_tag": latest_release["tag"],
@@ -780,8 +858,11 @@ def main() -> None:
     ET.fromstring(snake_out)
     SNAKE_SVG.write_text(snake_out, encoding="utf-8")
 
-    update_readme_snapshot(metrics)
-    print(f"Updated telemetry-live.svg, snake-premium.svg ({theme['label']}), & README ({metrics['sync_str']} {metrics['tz_label']})")
+    update_readme_snapshot(metrics, cfg)
+    print(
+        f"Updated telemetry-live.svg, snake-premium.svg ({theme['label']}), & README "
+        f"[{total_repos} repos = {pub_repos} pub + {priv_repos} priv ({'live' if private_live else 'fallback'})]"
+    )
 
 
 if __name__ == "__main__":

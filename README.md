@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="#about">About</a> ·
-  <a href="#live-telemetry">Live Telemetry</a> ·
+  <a href="#live-telemetry--contribution-snake">Telemetry &amp; Snake</a> ·
   <a href="#featured-work">Featured Work</a> ·
   <a href="#focus-areas">Focus Areas</a> ·
   <a href="#tech-stack">Tech Stack</a> ·
@@ -31,7 +31,7 @@
 
 I’m **MD Mahdi Islam** — a software developer and digital designer based in **Dhaka, Bangladesh**.
 
-I work across web platforms, native Android and Windows desktop utilities, developer automation, and defensive security tooling. My focus is building clean, well-documented, reliable software where visual craft and low-level system understanding complement each other.
+I work across web platforms, native Android and Windows desktop utilities, developer automation, and defensive security tooling across **open-source** and **private R&D** repositories. My focus is building clean, well-documented, reliable software where visual craft and low-level system understanding complement each other.
 
 ---
 
@@ -49,13 +49,13 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 <!-- LIVE_SNAPSHOT_START -->
 <p align="center">
-  <sub>🟢 <b>Live Telemetry Synced:</b> <code>2026-12-27 20:44 BDT</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>365d Contributions:</b> <code>164</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
+  <sub>🟢 <b>Live Synced:</b> <code>2026-12-27 20:50 BDT</code> · <b>Repos:</b> <code>84 (24 pub · 60 priv)</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
 </p>
 
 <details>
-  <summary><b>📡 Live Showcase Telemetry &amp; Release Feed</b> <sub>(auto-updated by GitHub Actions every 6h)</sub></summary>
+  <summary><b>📡 Live Ecosystem Snapshot &amp; Release Feed</b> <sub>(24 public · 60 private [live API] · auto-updated every 6h)</sub></summary>
 
-| Showcase Repo | Language | Latest Release | Last Pushed |
+| Public Showcase Repo | Language | Latest Release | Last Pushed |
 | --- | --- | --- | --- |
 | **[Devil-eye](https://github.com/mahdi2372/Devil-eye)** | `Python` | `v0.8.3` | `2026-12-22` |
 | **[ProPS1Studio](https://github.com/mahdi2372/ProPS1Studio)** | `C#` | `v1.0.1` | `2026-12-20` |
@@ -70,6 +70,8 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 ## Featured Work
 
+### Public & Open-Source Projects
+
 | Project | Focus | Stack |
 | --- | --- | --- |
 | **[Devil-eye](https://github.com/mahdi2372/Devil-eye)** | Defensive anti-cheat, kernel posture & Windows forensic suite (`56+` documented rules + web dashboard) | `Python` · `CI/CD` · `MIT` |
@@ -77,6 +79,20 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 | **[TeleBackup](https://github.com/mahdi2372/TeleBackup)** | Native Android backup utility (no Gradle) exporting media, contacts, SMS & call logs to a user-owned bot | `Java` · `Android SDK` |
 | **[PortfolioApp](https://github.com/mahdi2372/PortfolioApp)** | Native Material Design 3 personal portfolio app with project filtering, experience timeline & theme toggle | `Java` · `Material 3` |
 | **[tgadmin-updates](https://github.com/mahdi2372/tgadmin-updates)** | Self-hosted, single-device Android administration release feed and GitHub Pages showcase | `Android` · `GitHub Pages` |
+
+### Selected Private R&D & Closed-Source Projects
+
+<!-- PRIVATE_SHOWCASE_START -->
+| Private Project | Focus | Stack | Access / Distribution |
+| --- | --- | --- | --- |
+| **`VeloxCapStudio`** | 4K 120fps GPU-accelerated cross-platform screen recorder & audio studio (DXGI, NVENC/QSV, Rust cpal) | `TypeScript · Rust` | `Closed Source` |
+| **`anix`** | Ad-free liquid-glass anime discovery platform backed by AniList GraphQL API & local schedules | `TypeScript · React` | [Live Demo](https://anix-two.vercel.app) |
+| **`TeleGuard`** | Personal Android anti-theft & owner-authorized Telegram Bot suite with 70+ commands & signed releases | `Kotlin · Android SDK` | [Signed Releases](https://github.com/mahdi2372/TeleGuard-releases) |
+| **`WARescue`** | Non-root Android WhatsApp media recovery & offline local notification vault (no internet permission) | `Kotlin · Jetpack Compose` | `Closed Source` |
+| **`AndroidOptimizer`** | PulseOpt Pro — 94-tool non-root Material 3 Android RAM, storage, battery & FPS optimizer | `Kotlin · Jetpack Compose` | `Closed Source` |
+| **`TakaHisab`** | Offline Bengali personal finance & daily ledger Android app backed by local SQLite | `Kotlin · SQLite` | `Closed Source` |
+| **`TaskFlow`** | Zero-dependency Node.js CLI task manager with priorities, due dates & local JSON storage | `JavaScript · Node.js` | `Closed Source` |
+<!-- PRIVATE_SHOWCASE_END -->
 
 ---
 
@@ -89,7 +105,7 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 <br />
 
 - **Web & Digital Design** — Responsive interfaces, React and TypeScript applications, Three.js visuals, design systems, and motion-driven UX.
-- **Desktop & Mobile Engineering** — Native Android apps (`Java`, `Kotlin`, Material 3) and lightweight Windows desktop utilities (`C#`, `.NET`).
+- **Desktop & Mobile Engineering** — Native Android apps (`Kotlin`, `Java`, Jetpack Compose, Material 3) and GPU-accelerated Windows/cross-platform utilities (`C#`, `TypeScript`, `Rust`).
 - **Defensive Security & Systems** — Windows internals, PE inspection, forensic posture checks, integrity validation, and defensive audit suites.
 - **Automation & Reproducible Delivery** — Single-purpose CLI tools, automated GitHub Actions builds, signed artifacts, and SHA-256 checksums.
 
@@ -99,9 +115,9 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 | Layer | Technologies |
 | --- | --- |
-| **Languages** | `Python` · `C#` · `C` · `C++` · `TypeScript` · `JavaScript` · `Java` · `Kotlin` · `PowerShell` · `SQL` · `Bash` |
+| **Languages** | `Python` · `C#` · `Kotlin` · `Java` · `TypeScript` · `JavaScript` · `C / C++` · `Rust` · `PowerShell` · `SQL` · `Bash` |
 | **Web & Design** | `React` · `Three.js` · `HTML / CSS` · `Design Systems` · `Motion & UX` |
-| **Mobile & Desktop** | `Android SDK` · `Material 3` · `.NET` · `Windows API` |
+| **Mobile & Desktop** | `Android SDK` · `Jetpack Compose` · `Material 3` · `.NET` · `SQLite` · `Windows API` |
 | **Security & Delivery** | `Forensic Auditing` · `PE Analysis` · `Git` · `GitHub Actions` · `SHA-256 Verification` |
 
 ---
@@ -123,9 +139,9 @@ I work across web platforms, native Android and Windows desktop utilities, devel
   <summary><b>⚙️ How This Real-Time Profile Engine Works</b></summary>
 
 - **Zero third-party downtime:** Custom Python renderer (`scripts/update_telemetry.py`) generates local animated 3D glassmorphic SVGs (`telemetry-live.svg` + `snake-premium.svg`) served directly from GitHub.
-- **Live data sources:** Queries GitHub GraphQL (`contributionsCollection`, 52-week shortest-path snake grid, original-repo language bytes, showcase releases) and checks live portfolio uptime (`mahdi-islam.vercel.app`).
+- **Live public + private telemetry:** Queries GitHub GraphQL (`contributionsCollection`, 52-week shortest-path snake grid, original-repo language bytes, showcase releases) and checks live portfolio uptime (`mahdi-islam.vercel.app`). Supports `GH_PROFILE_TOKEN` for live private repository counts/code bytes, with safe `profile.config.json` baseline fallback when running under repo-scoped `GITHUB_TOKEN`.
 - **Automated sync:** `.github/workflows/update-profile.yml` runs on a 6-hour cron schedule, on config/script updates, and via manual dispatch (`workflow_dispatch`).
-- **Themeable & Configurable:** Switch themes (`obsidian-aurora`, `royal-gold`, `emerald-cyber`), exclude noisy repos, and tune showcase repositories in `profile.config.json`.
+- **Themeable & Configurable:** Switch themes (`obsidian-aurora`, `royal-gold`, `emerald-cyber`), curate private showcase entries, exclude noisy repos, and tune showcase repositories in `profile.config.json`.
 
 </details>
 

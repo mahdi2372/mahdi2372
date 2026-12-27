@@ -6,12 +6,26 @@
   "timezone_offset_hours": 6,
   "timezone_label": "BDT",
   "heatmap_weeks": 20,
+  "private_repos_fallback": 60,
   "showcase_repos": [
     "Devil-eye",
     "ProPS1Studio",
     "TeleBackup",
     "PortfolioApp",
     "tgadmin-updates"
+  ],
+  "include_private_repos_in_langs": [
+    "VeloxCapStudio",
+    "anix",
+    "TeleGuard",
+    "wa-rescue",
+    "WARescue",
+    "TakaHisab",
+    "TaskFlow",
+    "AndroidOptimizer",
+    "YouTubeAutomation",
+    "RemoteSupport",
+    "Daisy"
   ],
   "exclude_repos_from_langs": [
     "Dark-Cleaner",
@@ -24,5 +38,69 @@
     "wav",
     "auto-update",
     "khhb"
-  ]
+  ],
+  "private_showcase": [
+    {
+      "name": "VeloxCapStudio",
+      "focus": "4K 120fps GPU-accelerated cross-platform screen recorder & audio studio (DXGI, NVENC/QSV, Rust cpal)",
+      "stack": "TypeScript \u00b7 Rust",
+      "link_label": "Closed Source",
+      "link_url": ""
+    },
+    {
+      "name": "anix",
+      "focus": "Ad-free liquid-glass anime discovery platform backed by AniList GraphQL API & local schedules",
+      "stack": "TypeScript \u00b7 React",
+      "link_label": "Live Demo",
+      "link_url": "https://anix-two.vercel.app"
+    },
+    {
+      "name": "TeleGuard",
+      "focus": "Personal Android anti-theft & owner-authorized Telegram Bot suite with 70+ commands & signed releases",
+      "stack": "Kotlin \u00b7 Android SDK",
+      "link_label": "Signed Releases",
+      "link_url": "https://github.com/mahdi2372/TeleGuard-releases"
+    },
+    {
+      "name": "WARescue",
+      "focus": "Non-root Android WhatsApp media recovery & offline local notification vault (no internet permission)",
+      "stack": "Kotlin \u00b7 Jetpack Compose",
+      "link_label": "Closed Source",
+      "link_url": ""
+    },
+    {
+      "name": "AndroidOptimizer",
+      "focus": "PulseOpt Pro \u2014 94-tool non-root Material 3 Android RAM, storage, battery & FPS optimizer",
+      "stack": "Kotlin \u00b7 Jetpack Compose",
+      "link_label": "Closed Source",
+      "link_url": ""
+    },
+    {
+      "name": "TakaHisab",
+      "focus": "Offline Bengali personal finance & daily ledger Android app backed by local SQLite",
+      "stack": "Kotlin \u00b7 SQLite",
+      "link_label": "Closed Source",
+      "link_url": ""
+    },
+    {
+      "name": "TaskFlow",
+      "focus": "Zero-dependency Node.js CLI task manager with priorities, due dates & local JSON storage",
+      "stack": "JavaScript \u00b7 Node.js",
+      "link_label": "Closed Source",
+      "link_url": ""
+    }
+  ],
+  "private_lang_bytes_fallback": {
+    "Kotlin": 1364404,
+    "TypeScript": 392887,
+    "Rust": 146488,
+    "C++": 134081,
+    "CSS": 122121,
+    "Python": 115942,
+    "Java": 46515,
+    "JavaScript": 25137,
+    "Shell": 2501,
+    "CMake": 479,
+    "HTML": 422
+  }
 }
