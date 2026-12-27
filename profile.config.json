@@ -1,0 +1,27 @@
+{
+  "username": "mahdi2372",
+  "display_name": "MD MAHDI ISLAM",
+  "portfolio_url": "https://mahdi-islam.vercel.app/",
+  "timezone_offset_hours": 6,
+  "timezone_label": "BDT",
+  "heatmap_weeks": 20,
+  "showcase_repos": [
+    "Devil-eye",
+    "ProPS1Studio",
+    "TeleBackup",
+    "PortfolioApp",
+    "tgadmin-updates"
+  ],
+  "exclude_repos_from_langs": [
+    "Dark-Cleaner",
+    "dark-auth",
+    "obfshield",
+    "dark-nuker",
+    "DARK-NET-SHOP",
+    "Lan-traffic-spy-",
+    "dll",
+    "wav",
+    "auto-update",
+    "khhb"
+  ]
+}
