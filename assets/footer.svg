@@ -1,29 +1,29 @@
 <svg width="880" height="114" viewBox="0 0 880 114" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ft-title ft-desc">
-  <title id="ft-title">MD Mahdi Islam COSMIC UNIVERSE Footer</title>
+  <title id="ft-title">MD Mahdi Islam MATRIX TUI CONSOLE Footer</title>
   <desc id="ft-desc">Animated closing banner reading Design with clarity, ship responsibly.</desc>
   <defs>
     <clipPath id="ftClip"><rect x="1" y="1" width="878" height="112" rx="16"/></clipPath>
     <linearGradient id="ftBg" x1="0" y1="0" x2="880" y2="114" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#02010A"/>
-      <stop offset="0.5" stop-color="#08061F"/>
-      <stop offset="1" stop-color="#02010A"/>
+      <stop stop-color="#020804"/>
+      <stop offset="0.5" stop-color="#051209"/>
+      <stop offset="1" stop-color="#020804"/>
     </linearGradient>
     <linearGradient id="ftLine" x1="48" y1="42" x2="832" y2="42" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="0.2" stop-color="#38BDF8"/>
-      <stop offset="0.5" stop-color="#E879F9"/>
-      <stop offset="0.8" stop-color="#FDE68A"/>
-      <stop offset="1" stop-color="#FDE68A" stop-opacity="0"/>
+      <stop stop-color="#22C55E" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#22C55E"/>
+      <stop offset="0.5" stop-color="#10B981"/>
+      <stop offset="0.8" stop-color="#BBF7D0"/>
+      <stop offset="1" stop-color="#BBF7D0" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ftSweep" x1="-160" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
       <stop stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FDE68A" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#BBF7D0" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#22C55E" stop-opacity="0"/>
       <animate attributeName="x1" values="-160;880" dur="4.2s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0;1040" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
     <pattern id="ftGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#38BDF8" stroke-opacity="0.045"/>
+      <path d="M32 0H0V32" stroke="#22C55E" stroke-opacity="0.045"/>
     </pattern>
     <filter id="ftGlow" x="-80%" y="-80%" width="260%" height="260%">
       <feGaussianBlur stdDeviation="3.5" result="b"/>
@@ -34,47 +34,34 @@
   <g clip-path="url(#ftClip)">
     <rect width="880" height="114" fill="url(#ftBg)"/>
     <rect width="880" height="114" fill="url(#ftGrid)"/>
-    <ellipse cx="668" cy="47" rx="246" ry="62" fill="#E879F9" fill-opacity="0.14"><animate attributeName="cx" values="668;624;668" keyTimes="0;0.5;1" dur="14s" repeatCount="indefinite"/></ellipse>
-    <ellipse cx="193" cy="88" rx="281" ry="59" fill="#38BDF8" fill-opacity="0.11"><animate attributeName="cy" values="88;72;88" keyTimes="0;0.5;1" dur="16s" repeatCount="indefinite"/></ellipse>
-    <circle cx="409.2" cy="42.3" r="0.7" fill="#94A3B8" opacity="0.64"><animate attributeName="opacity" values="0.16;0.64;0.16" keyTimes="0;0.5;1" dur="3.0s" begin="0.3s" repeatCount="indefinite"/></circle>
-    <circle cx="744.0" cy="58.1" r="0.9" fill="#BAE6FD" opacity="0.67"/>
-    <circle cx="44.0" cy="101.6" r="1.4" fill="#FFFFFF" opacity="0.36"/>
-    <circle cx="265.4" cy="17.0" r="1.8" fill="#BAE6FD" opacity="0.66"><animate attributeName="opacity" values="0.17;0.66;0.17" keyTimes="0;0.5;1" dur="3.3s" begin="2.6s" repeatCount="indefinite"/></circle>
-    <circle cx="406.5" cy="99.8" r="1.1" fill="#FDE68A" opacity="0.52"/>
-    <circle cx="666.7" cy="54.7" r="1.1" fill="#FFFFFF" opacity="0.4"/>
-    <circle cx="68.3" cy="25.3" r="0.7" fill="#BAE6FD" opacity="0.71"><animate attributeName="opacity" values="0.18;0.71;0.18" keyTimes="0;0.5;1" dur="2.8s" begin="3.1s" repeatCount="indefinite"/></circle>
-    <circle cx="830.2" cy="47.3" r="1.8" fill="#FDE68A" opacity="0.67"/>
-    <circle cx="680.4" cy="15.7" r="1.8" fill="#E9D5FF" opacity="0.61"/>
-    <circle cx="42.6" cy="44.5" r="1.1" fill="#E9D5FF" opacity="0.47"><animate attributeName="opacity" values="0.12;0.47;0.12" keyTimes="0;0.5;1" dur="3.1s" begin="1.8s" repeatCount="indefinite"/></circle>
-    <circle cx="147.0" cy="62.1" r="1.4" fill="#E9D5FF" opacity="0.38"/>
-    <circle cx="236.5" cy="21.5" r="1.4" fill="#BAE6FD" opacity="0.3"/>
-    <circle cx="425.9" cy="64.1" r="0.9" fill="#FDE68A" opacity="0.51"><animate attributeName="opacity" values="0.13;0.51;0.13" keyTimes="0;0.5;1" dur="4.6s" begin="0.4s" repeatCount="indefinite"/></circle>
-    <circle cx="420.9" cy="19.7" r="0.9" fill="#BAE6FD" opacity="0.8"/>
-    <circle cx="87.4" cy="92.2" r="0.9" fill="#94A3B8" opacity="0.71"/>
-    <circle cx="82.3" cy="31.9" r="1.1" fill="#94A3B8" opacity="0.47"><animate attributeName="opacity" values="0.12;0.47;0.12" keyTimes="0;0.5;1" dur="5.4s" begin="1.9s" repeatCount="indefinite"/></circle>
-    <circle cx="203.9" cy="29.1" r="1.8" fill="#FFFFFF" opacity="0.44"/>
-    <circle cx="668.4" cy="50.2" r="1.8" fill="#FDE68A" opacity="0.78"/>
-    <circle cx="669.7" cy="42.0" r="0.9" fill="#BAE6FD" opacity="0.39"><animate attributeName="opacity" values="0.1;0.39;0.1" keyTimes="0;0.5;1" dur="3.8s" begin="3.9s" repeatCount="indefinite"/></circle>
-    <circle cx="445.0" cy="67.2" r="1.4" fill="#FDE68A" opacity="0.35"/>
-    <circle cx="179.3" cy="20.2" r="1.8" fill="#FDE68A" opacity="0.72"/>
-    <circle cx="463.2" cy="24.0" r="0.7" fill="#FDE68A" opacity="0.52"><animate attributeName="opacity" values="0.13;0.52;0.13" keyTimes="0;0.5;1" dur="3.5s" begin="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="789.4" cy="17.1" r="1.4" fill="#BAE6FD" opacity="0.81"/>
-    <circle cx="562.8" cy="87.6" r="0.7" fill="#FFFFFF" opacity="0.69"/>
-    <path d="M155.1 63.8 L156.29999999999998 67.1 L159.6 68.3 L156.29999999999998 69.5 L155.1 72.8 L153.9 69.5 L150.6 68.3 L153.9 67.1 Z" fill="#38BDF8" opacity="0.8"><animate attributeName="opacity" values="0.2;0.95;0.2" keyTimes="0;0.5;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></path>
-    <path d="M592.6 87.3 L593.8000000000001 89.6 L596.1 90.8 L593.8000000000001 92.0 L592.6 94.3 L591.4 92.0 L589.1 90.8 L591.4 89.6 Z" fill="#38BDF8" opacity="0.8"><animate attributeName="opacity" values="0.2;0.95;0.2" keyTimes="0;0.5;1" dur="5.1s" begin="1.1s" repeatCount="indefinite"/></path>
-    <path d="M 440 42 L 160 114 M 440 42 L 300 114 M 440 42 L 580 114 M 440 42 L 720 114" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="0" y1="6" x2="880" y2="6" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="14" x2="880" y2="14" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="22" x2="880" y2="22" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="30" x2="880" y2="30" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="38" x2="880" y2="38" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="46" x2="880" y2="46" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="54" x2="880" y2="54" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="62" x2="880" y2="62" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="70" x2="880" y2="70" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="78" x2="880" y2="78" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="86" x2="880" y2="86" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="94" x2="880" y2="94" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="102" x2="880" y2="102" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="110" x2="880" y2="110" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <rect x="0" y="0" width="880" height="18" fill="#22C55E" fill-opacity="0.07"><animate attributeName="y" values="-18;132" dur="5.5s" repeatCount="indefinite"/></rect>
+    <path d="M 440 42 L 160 114 M 440 42 L 300 114 M 440 42 L 580 114 M 440 42 L 720 114" stroke="#22C55E" stroke-opacity="0.08" stroke-width="1"/>
   </g>
-  <rect x="1" y="1" width="878" height="112" rx="16" stroke="#261E4A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="112" rx="16" stroke="#12381E" stroke-width="1.5"/>
 
   <rect x="48" y="41" width="784" height="2" rx="1" fill="url(#ftLine)"/>
   <rect x="48" y="40.75" width="784" height="2.5" rx="1.25" fill="url(#ftSweep)"/>
 
   <g transform="translate(440 42)">
-    <polygon points="0,-9 9,0 0,9 -9,0" fill="#0A0720" stroke="#38BDF8" stroke-width="1.6"/>
-    <circle r="3.5" fill="#FDE68A" filter="url(#ftGlow)">
+    <polygon points="0,-9 9,0 0,9 -9,0" fill="#041007" stroke="#22C55E" stroke-width="1.6"/>
+    <circle r="3.5" fill="#BBF7D0" filter="url(#ftGlow)">
       <animate attributeName="r" values="2.5;4.5;2.5" keyTimes="0;0.5;1" dur="2.6s" repeatCount="indefinite"/>
     </circle>
   </g>
 
-  <text x="440" y="82" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3">DESIGN WITH CLARITY&#160;&#160;•&#160;&#160;SHIP RESPONSIBLY</text>
+  <text x="440" y="82" text-anchor="middle" fill="#A7F3D0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3">DESIGN WITH CLARITY&#160;&#160;•&#160;&#160;SHIP RESPONSIBLY</text>
 </svg>

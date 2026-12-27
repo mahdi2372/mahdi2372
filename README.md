@@ -50,7 +50,7 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 <!-- LIVE_SNAPSHOT_START -->
 <p align="center">
-  <sub>🟢 <b>Live Synced:</b> <code>2026-12-27 23:43 BDT</code> · <b>Theme:</b> <code>cosmic-universe</code> · <b>Repos:</b> <code>84 (24 pub · 60 priv)</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
+  <sub>🟢 <b>Live Synced:</b> <code>2026-12-27 23:46 BDT</code> · <b>Theme:</b> <code>matrix-terminal</code> · <b>Repos:</b> <code>84 (24 pub · 60 priv)</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
 </p>
 
 <details>
@@ -69,16 +69,16 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 <!-- THEME_STUDIO_START -->
 <details>
-  <summary><b>🎨 Theme Studio — 6 Full Designs &amp; 1-Click Switcher</b> <sub>(Active: <code>COSMIC UNIVERSE</code> · <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml">Switch Theme via Actions</a>)</sub></summary>
+  <summary><b>🎨 Theme Studio — 6 Full Designs &amp; 1-Click Switcher</b> <sub>(Active: <code>MATRIX TUI CONSOLE</code> · <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml">Switch Theme via Actions</a>)</sub></summary>
 
 Switch the entire profile aesthetic (hero 3D scene, stickers, live telemetry HUD, snake arena, architecture stack, workflow &amp; buttons) in **1 click**: open [**Actions → Update Real-Time Telemetry → Run workflow**](https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml) and pick any theme from the dropdown (or edit `"theme"` in `profile.config.json`).
 
 | Theme ID | Name | Visual Style | Status |
 | --- | --- | --- | --- |
-| `cosmic-universe` | **COSMIC UNIVERSE** | Deep-Space Galaxy · Ringed Exoplanet · Nebula Starfield | **Active ✓** |
+| `cosmic-universe` | **COSMIC UNIVERSE** | Deep-Space Galaxy · Ringed Exoplanet · Nebula Starfield | Available |
 | `cyberpunk-neon` | **CYBERPUNK SYNTHWAVE** | Laser Horizon · Holographic Prism · Hot Neon Magenta & Cyan | Available |
 | `crimson-eclipse` | **CRIMSON ECLIPSE** | Solar Eclipse Corona · Volcanic Obsidian · Molten Ember | Available |
-| `matrix-terminal` | **MATRIX TUI CONSOLE** | Phosphor CRT Scanlines · Terminal Matrix · Cyber Shell | Available |
+| `matrix-terminal` | **MATRIX TUI CONSOLE** | Phosphor CRT Scanlines · Terminal Matrix · Cyber Shell | **Active ✓** |
 | `arctic-titanium` | **ARCTIC TITANIUM** | Frosted Glass Minimal · Brushed Silver · Glacial Ice | Available |
 | `noir-gold` | **NOIR CHAMPAGNE GOLD** | Obsidian Carbon · 24K Gold Bevels · Champagne Highlights | Available |
 
