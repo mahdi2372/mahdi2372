@@ -1,0 +1,67 @@
+<svg width="880" height="114" viewBox="0 0 880 114" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ft-title ft-desc">
+  <title id="ft-title">MD Mahdi Islam MATRIX TUI CONSOLE Footer</title>
+  <desc id="ft-desc">Animated closing banner reading Design with clarity, ship responsibly.</desc>
+  <defs>
+    <clipPath id="ftClip"><rect x="1" y="1" width="878" height="112" rx="16"/></clipPath>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="880" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020804"/>
+      <stop offset="0.5" stop-color="#051209"/>
+      <stop offset="1" stop-color="#020804"/>
+    </linearGradient>
+    <linearGradient id="ftLine" x1="48" y1="42" x2="832" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#22C55E"/>
+      <stop offset="0.5" stop-color="#10B981"/>
+      <stop offset="0.8" stop-color="#BBF7D0"/>
+      <stop offset="1" stop-color="#BBF7D0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ftSweep" x1="-160" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#BBF7D0" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#22C55E" stop-opacity="0"/>
+      <animate attributeName="x1" values="-160;880" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1040" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="ftGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#22C55E" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="ftGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ftClip)">
+    <rect width="880" height="114" fill="url(#ftBg)"/>
+    <rect width="880" height="114" fill="url(#ftGrid)"/>
+    <line x1="0" y1="6" x2="880" y2="6" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="14" x2="880" y2="14" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="22" x2="880" y2="22" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="30" x2="880" y2="30" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="38" x2="880" y2="38" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="46" x2="880" y2="46" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="54" x2="880" y2="54" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="62" x2="880" y2="62" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="70" x2="880" y2="70" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="78" x2="880" y2="78" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="86" x2="880" y2="86" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="94" x2="880" y2="94" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="102" x2="880" y2="102" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="110" x2="880" y2="110" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <rect x="0" y="0" width="880" height="18" fill="#22C55E" fill-opacity="0.07"><animate attributeName="y" values="-18;132" dur="5.5s" repeatCount="indefinite"/></rect>
+    <path d="M 440 42 L 160 114 M 440 42 L 300 114 M 440 42 L 580 114 M 440 42 L 720 114" stroke="#22C55E" stroke-opacity="0.08" stroke-width="1"/>
+  </g>
+  <rect x="1" y="1" width="878" height="112" rx="16" stroke="#12381E" stroke-width="1.5"/>
+
+  <rect x="48" y="41" width="784" height="2" rx="1" fill="url(#ftLine)"/>
+  <rect x="48" y="40.75" width="784" height="2.5" rx="1.25" fill="url(#ftSweep)"/>
+
+  <g transform="translate(440 42)">
+    <polygon points="0,-9 9,0 0,9 -9,0" fill="#041007" stroke="#22C55E" stroke-width="1.6"/>
+    <circle r="3.5" fill="#BBF7D0" filter="url(#ftGlow)">
+      <animate attributeName="r" values="2.5;4.5;2.5" keyTimes="0;0.5;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="440" y="82" text-anchor="middle" fill="#A7F3D0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3">DESIGN WITH CLARITY&#160;&#160;•&#160;&#160;SHIP RESPONSIBLY</text>
+</svg>

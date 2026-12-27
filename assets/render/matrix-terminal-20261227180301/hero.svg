@@ -1,0 +1,172 @@
+<svg width="880" height="276" viewBox="0 0 880 276" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">MD Mahdi Islam — MATRIX TUI CONSOLE 3D Profile</title>
+  <desc id="hero-desc">Animated MATRIX TUI CONSOLE developer profile header for MD Mahdi Islam.</desc>
+  <defs>
+    <clipPath id="heroClip"><rect x="1" y="1" width="878" height="274" rx="18"/></clipPath>
+    <clipPath id="planetClip"><circle cx="726" cy="140" r="47.5"/></clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="276" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020804"/>
+      <stop offset="0.52" stop-color="#051209"/>
+      <stop offset="1" stop-color="#081C0E"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="42" y1="68" x2="480" y2="115" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#ECFDF5"/>
+      <stop offset="1" stop-color="#BBF7D0"/>
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="0.4" cy="0.4" r="0.65">
+      <stop stop-color="#FFFBEB"/>
+      <stop offset="0.45" stop-color="#FDE047"/>
+      <stop offset="0.82" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </radialGradient>
+    <linearGradient id="topRibbon" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E"/>
+      <stop offset="0.5" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#BBF7D0"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="-220" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+      <animate attributeName="x1" values="-220;900" dur="4.6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1120" dur="4.6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="coreTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#BBF7D0"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <radialGradient id="planetBody" cx="0.34" cy="0.28" r="0.74">
+      <stop stop-color="#BBF7D0"/>
+      <stop offset="0.35" stop-color="#22C55E"/>
+      <stop offset="0.72" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#020804"/>
+    </radialGradient>
+    <radialGradient id="planetAura" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#10B981" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bgGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#22C55E" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="880" height="276" fill="url(#bgGrad)"/>
+    <rect width="880" height="276" fill="url(#bgGrid)"/>
+    <line x1="0" y1="6" x2="880" y2="6" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="14" x2="880" y2="14" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="22" x2="880" y2="22" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="30" x2="880" y2="30" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="38" x2="880" y2="38" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="46" x2="880" y2="46" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="54" x2="880" y2="54" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="62" x2="880" y2="62" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="70" x2="880" y2="70" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="78" x2="880" y2="78" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="86" x2="880" y2="86" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="94" x2="880" y2="94" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="102" x2="880" y2="102" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="110" x2="880" y2="110" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="118" x2="880" y2="118" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="126" x2="880" y2="126" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="134" x2="880" y2="134" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="142" x2="880" y2="142" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="150" x2="880" y2="150" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="158" x2="880" y2="158" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="166" x2="880" y2="166" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="174" x2="880" y2="174" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="182" x2="880" y2="182" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="190" x2="880" y2="190" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="198" x2="880" y2="198" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="206" x2="880" y2="206" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="214" x2="880" y2="214" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="222" x2="880" y2="222" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="230" x2="880" y2="230" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="238" x2="880" y2="238" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="246" x2="880" y2="246" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="254" x2="880" y2="254" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="262" x2="880" y2="262" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <line x1="0" y1="270" x2="880" y2="270" stroke="#22C55E" stroke-opacity="0.045" stroke-width="1"/>
+    <rect x="0" y="0" width="880" height="18" fill="#22C55E" fill-opacity="0.07"><animate attributeName="y" values="-18;294" dur="5.5s" repeatCount="indefinite"/></rect>
+    <rect x="0" y="0" width="880" height="3" fill="url(#topRibbon)"/>
+    <rect x="0" y="0" width="880" height="3" fill="url(#shimmer)"/>
+  </g>
+  <rect x="1" y="1" width="878" height="274" rx="18" stroke="#12381E" stroke-width="1.5"/>
+
+  <g font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <circle cx="51" cy="48" r="5" fill="#BBF7D0"/>
+    <circle cx="51" cy="48" r="5" fill="none" stroke="#BBF7D0" stroke-width="1.5">
+      <animate attributeName="r" values="5;14" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="68" y="53" fill="#A7F3D0" font-size="13.5" font-weight="700" letter-spacing="2">DHAKA, BANGLADESH&#160;&#160;•&#160;&#160;OPEN TO COLLABORATION</text>
+
+    <text x="44" y="110" fill="url(#titleGrad)" font-size="44" font-weight="800" letter-spacing="-1">MD MAHDI ISLAM</text>
+    <text x="44" y="147" fill="#A7F3D0" font-size="20" font-weight="500">Full-Spectrum Developer &amp; Digital Designer</text>
+
+    <g font-size="13.5" font-weight="600" text-anchor="middle">
+      <g>
+        <rect x="44" y="173" width="124" height="35" rx="9" fill="#041007" fill-opacity="0.9" stroke="#22C55E" stroke-opacity="0.65"/>
+        <line x1="56" y1="173.5" x2="156" y2="173.5" stroke="#BBF7D0" stroke-opacity="0.55" stroke-width="1"/>
+        <text x="106" y="195.5" fill="#ECFDF5">Systems &amp; CLI</text>
+      </g>
+      <g>
+        <rect x="180" y="173" width="126" height="35" rx="9" fill="#041007" fill-opacity="0.9" stroke="#10B981" stroke-opacity="0.65"/>
+        <line x1="192" y1="173.5" x2="294" y2="173.5" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1"/>
+        <text x="243" y="195.5" fill="#ECFDF5">Web &amp; 3D UI</text>
+      </g>
+      <g>
+        <rect x="318" y="173" width="132" height="35" rx="9" fill="#041007" fill-opacity="0.9" stroke="#4ADE80" stroke-opacity="0.65"/>
+        <line x1="330" y1="173.5" x2="438" y2="173.5" stroke="#22C55E" stroke-opacity="0.55" stroke-width="1"/>
+        <text x="384" y="195.5" fill="#ECFDF5">Android &amp; Win</text>
+      </g>
+      <g>
+        <rect x="462" y="173" width="136" height="35" rx="9" fill="#041007" fill-opacity="0.9" stroke="#BBF7D0" stroke-opacity="0.65"/>
+        <line x1="474" y1="173.5" x2="586" y2="173.5" stroke="#BBF7D0" stroke-opacity="0.6" stroke-width="1"/>
+        <text x="530" y="195.5" fill="#ECFDF5">Defensive Sec</text>
+      </g>
+    </g>
+
+    <text x="44" y="239" fill="#5E9A74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">SHELL: /DEV/TTY0  //  MODE: ROOT_AUDIT&#160;&#160;//&#160;&#160;THEME: MATRIX TUI CONSOLE</text>
+  </g>
+
+  
+  <g opacity="0.92">
+    <polygon points="726.0,144.0 816.07,196.0 726.0,248.0 635.93,196.0" fill="#041007" stroke="#12381E" stroke-width="1.2"/>
+    <polygon points="635.93,196.0 726.0,248.0 726.0,253.0 635.93,201.0" fill="#020804" stroke="#12381E" stroke-width="1"/>
+    <polygon points="816.07,196.0 726.0,248.0 726.0,253.0 816.07,201.0" fill="#020804" stroke="#12381E" stroke-width="1"/>
+    <ellipse cx="726" cy="196" rx="32" ry="12" fill="#000000" opacity="0.65">
+      <animate attributeName="rx" values="30;38;30" keyTimes="0;0.5;1" dur="5.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </ellipse>
+  </g>
+  <g transform="translate(726 136) rotate(-18)">
+    <path d="M -102 0 A 102 33 0 0 1 102 0" stroke="#22C55E" stroke-opacity="0.34" stroke-width="1.5" stroke-dasharray="4 4"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-7;0,6;0,-7" keyTimes="0;0.5;1" dur="5.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <line x1="726.0" y1="140.0" x2="795.28" y2="180.0" stroke="#22C55E" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="726.0" y1="140.0" x2="656.72" y2="180.0" stroke="#22C55E" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="726.0" y1="140.0" x2="726.0" y2="60.0" stroke="#22C55E" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 3"/>
+    <g filter="url(#glowSoft)">
+      <animateTransform attributeName="transform" type="translate" values="0,3;0,-4;0,3" keyTimes="0;0.5;1" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="694.82,122.0 726.0,140.0 726.0,176.0 694.82,158.0" fill="#064E3B" stroke="#10B981" stroke-width="0.9"/>
+      <polygon points="757.18,122.0 726.0,140.0 726.0,176.0 757.18,158.0" fill="#052E16" stroke="#22C55E" stroke-width="0.9"/>
+      <polygon points="726.0,104.0 757.18,122.0 726.0,140.0 694.82,122.0" fill="url(#coreTop)" stroke="#BBF7D0" stroke-width="1"/>
+    </g>
+    <polygon points="656.72,100.0 726.0,140.0 726.0,220.0 656.72,180.0" fill="#10B981" fill-opacity="0.24" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.3"/>
+    <polygon points="795.28,100.0 726.0,140.0 726.0,220.0 795.28,180.0" fill="#22C55E" fill-opacity="0.18" stroke="#22C55E" stroke-opacity="0.68" stroke-width="1.3"/>
+    <polygon points="726.0,60.0 795.28,100.0 726.0,140.0 656.72,100.0" fill="#BBF7D0" fill-opacity="0.22" stroke="#BBF7D0" stroke-opacity="0.88" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(726 136) rotate(-18)">
+    <path d="M 102 0 A 102 33 0 0 1 -102 0" stroke="#22C55E" stroke-opacity="0.78" stroke-width="1.6"/>
+    <circle r="4" fill="#BBF7D0" filter="url(#glowSoft)">
+      <animateMotion path="M -102 0 A 102 33 0 0 1 102 0 A 102 33 0 0 1 -102 0 Z" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.3;1;1;0.3" keyTimes="0;0.47;0.52;0.97;1" dur="6.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
