@@ -1,0 +1,111 @@
+<svg width="880" height="268" viewBox="0 0 880 268" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ly-title ly-desc">
+  <title id="ly-title">ARCTIC TITANIUM 3D Isometric Focus Architecture</title>
+  <desc id="ly-desc">Four floating 3D isometric engineering layers connected to domain focus cards.</desc>
+  <defs>
+    <clipPath id="lyClip"><rect x="1" y="1" width="878" height="266" rx="16"/></clipPath>
+    <linearGradient id="lyBg" x1="0" y1="0" x2="880" y2="268" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D14"/>
+      <stop offset="0.55" stop-color="#0F1722"/>
+      <stop offset="1" stop-color="#162030"/>
+    </linearGradient>
+    <pattern id="lyGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#E2E8F0" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="lyGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#lyClip)">
+    <rect width="880" height="268" fill="url(#lyBg)"/>
+    <rect width="880" height="268" fill="url(#lyGrid)"/>
+    <circle cx="721" cy="85" r="214" fill="#E2E8F0" fill-opacity="0.10"/>
+    <circle cx="158" cy="227" r="187" fill="#7DD3FC" fill-opacity="0.08"/>
+  </g>
+  <rect x="1" y="1" width="878" height="266" rx="16" stroke="#293548" stroke-width="1.5"/>
+
+  <text x="32" y="36" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2.5">ARCHITECTURE &amp; FOCUS LAYERS</text>
+
+  <line x1="192" y1="74" x2="192" y2="236" stroke="#E2E8F0" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="4 4">
+    <animate attributeName="stroke-dashoffset" values="16;0" dur="1.6s" repeatCount="indefinite"/>
+  </line>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,2;0,-2;0,2" keyTimes="0;0.5;1" dur="5.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <polygon points="98.47,181.0 192.0,235.0 192.0,244.0 98.47,190.0" fill="#0E7490" fill-opacity="0.72" stroke="#F0F9FF" stroke-opacity="0.8" stroke-width="1.2"/>
+    <polygon points="285.53,181.0 192.0,235.0 192.0,244.0 285.53,190.0" fill="#080D14" fill-opacity="0.84" stroke="#F0F9FF" stroke-opacity="0.65" stroke-width="1.2"/>
+    <polygon points="192.0,127.0 285.53,181.0 192.0,235.0 98.47,181.0" fill="#F0F9FF" fill-opacity="0.28" stroke="#F0F9FF" stroke-opacity="0.95" stroke-width="1.4"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,3;0,-3;0,3" keyTimes="0;0.5;1" dur="5.6s" begin="0.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <polygon points="98.47,160.0 192.0,214.0 192.0,223.0 98.47,169.0" fill="#1E293B" fill-opacity="0.72" stroke="#94A3B8" stroke-opacity="0.8" stroke-width="1.2"/>
+    <polygon points="285.53,160.0 192.0,214.0 192.0,223.0 285.53,169.0" fill="#080D14" fill-opacity="0.84" stroke="#94A3B8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <polygon points="192.0,106.0 285.53,160.0 192.0,214.0 98.47,160.0" fill="#94A3B8" fill-opacity="0.28" stroke="#94A3B8" stroke-opacity="0.95" stroke-width="1.4"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,3;0,-3;0,3" keyTimes="0;0.5;1" dur="5.6s" begin="0.3s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <polygon points="98.47,139.0 192.0,193.0 192.0,202.0 98.47,148.0" fill="#0C4A6E" fill-opacity="0.72" stroke="#7DD3FC" stroke-opacity="0.8" stroke-width="1.2"/>
+    <polygon points="285.53,139.0 192.0,193.0 192.0,202.0 285.53,148.0" fill="#080D14" fill-opacity="0.84" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="1.2"/>
+    <polygon points="192.0,85.0 285.53,139.0 192.0,193.0 98.47,139.0" fill="#7DD3FC" fill-opacity="0.28" stroke="#7DD3FC" stroke-opacity="0.95" stroke-width="1.4"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,4;0,-4;0,4" keyTimes="0;0.5;1" dur="5.6s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <polygon points="98.47,118.0 192.0,172.0 192.0,181.0 98.47,127.0" fill="#1E293B" fill-opacity="0.72" stroke="#E2E8F0" stroke-opacity="0.8" stroke-width="1.2"/>
+    <polygon points="285.53,118.0 192.0,172.0 192.0,181.0 285.53,127.0" fill="#080D14" fill-opacity="0.84" stroke="#E2E8F0" stroke-opacity="0.65" stroke-width="1.2"/>
+    <polygon points="192.0,64.0 285.53,118.0 192.0,172.0 98.47,118.0" fill="#E2E8F0" fill-opacity="0.28" stroke="#E2E8F0" stroke-opacity="0.95" stroke-width="1.4"/>
+  </g>
+  
+  <path d="M 289.5 185.5 L 320 185.5 L 338 222 L 356 222" stroke="#F0F9FF" stroke-opacity="0.42" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <circle r="2.8" fill="#F0F9FF" filter="url(#lyGlow)">
+    <animateMotion path="M 289.5 185.5 L 320 185.5 L 338 222 L 356 222" dur="3.4s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M 289.5 164.5 L 320 164.5 L 338 174 L 356 174" stroke="#94A3B8" stroke-opacity="0.42" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <circle r="2.8" fill="#94A3B8" filter="url(#lyGlow)">
+    <animateMotion path="M 289.5 164.5 L 320 164.5 L 338 174 L 356 174" dur="3.4s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M 289.5 143.5 L 320 143.5 L 338 126 L 356 126" stroke="#7DD3FC" stroke-opacity="0.42" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <circle r="2.8" fill="#7DD3FC" filter="url(#lyGlow)">
+    <animateMotion path="M 289.5 143.5 L 320 143.5 L 338 126 L 356 126" dur="3.4s" begin="0.3s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M 289.5 122.5 L 320 122.5 L 338 78 L 356 78" stroke="#E2E8F0" stroke-opacity="0.42" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <circle r="2.8" fill="#E2E8F0" filter="url(#lyGlow)">
+    <animateMotion path="M 289.5 122.5 L 320 122.5 L 338 78 L 356 78" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    
+  <g transform="translate(360 202)">
+    <rect width="486" height="40" rx="10" fill="#0C131D" fill-opacity="0.92" stroke="#F0F9FF" stroke-opacity="0.48" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.35;0.92;0.35" keyTimes="0;0.5;1" dur="4.8s" begin="0.9s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="18" cy="20" r="4.5" fill="#F0F9FF"/>
+    <text x="34" y="18" fill="#F8FAFC" font-size="14" font-weight="700">01 · Systems &amp; Defensive Sec</text>
+    <text x="34" y="33" fill="#7C8BA1" font-size="12">Windows Internals · PE Inspection · Forensics</text>
+  </g>
+  <g transform="translate(360 154)">
+    <rect width="486" height="40" rx="10" fill="#0C131D" fill-opacity="0.92" stroke="#94A3B8" stroke-opacity="0.48" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.35;0.92;0.35" keyTimes="0;0.5;1" dur="4.8s" begin="0.6s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="18" cy="20" r="4.5" fill="#94A3B8"/>
+    <text x="34" y="18" fill="#F8FAFC" font-size="14" font-weight="700">02 · Android &amp; Windows Apps</text>
+    <text x="34" y="33" fill="#7C8BA1" font-size="12">Kotlin / Java · Jetpack Compose · C# / Rust</text>
+  </g>
+  <g transform="translate(360 106)">
+    <rect width="486" height="40" rx="10" fill="#0C131D" fill-opacity="0.92" stroke="#7DD3FC" stroke-opacity="0.48" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.35;0.92;0.35" keyTimes="0;0.5;1" dur="4.8s" begin="0.3s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="18" cy="20" r="4.5" fill="#7DD3FC"/>
+    <text x="34" y="18" fill="#F8FAFC" font-size="14" font-weight="700">03 · Automation &amp; CI/CD</text>
+    <text x="34" y="33" fill="#7C8BA1" font-size="12">CLI Utilities · GitHub Actions · Checksums</text>
+  </g>
+  <g transform="translate(360 58)">
+    <rect width="486" height="40" rx="10" fill="#0C131D" fill-opacity="0.92" stroke="#E2E8F0" stroke-opacity="0.48" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.35;0.92;0.35" keyTimes="0;0.5;1" dur="4.8s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="18" cy="20" r="4.5" fill="#E2E8F0"/>
+    <text x="34" y="18" fill="#F8FAFC" font-size="14" font-weight="700">04 · Web, Motion &amp; 3D UI</text>
+    <text x="34" y="33" fill="#7C8BA1" font-size="12">React · TypeScript · Three.js · Design Systems</text>
+  </g>
+  </g>
+</svg>
