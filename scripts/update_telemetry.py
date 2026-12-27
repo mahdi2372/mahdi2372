@@ -9,6 +9,7 @@ import html
 import json
 import os
 import re
+import shutil
 import socket
 import subprocess
 import sys
@@ -26,8 +27,7 @@ from theme_presets import THEMES
 
 CONFIG_PATH = ROOT / "profile.config.json"
 ASSETS_DIR = ROOT / "assets"
-TELEMETRY_SVG = ASSETS_DIR / "telemetry-live.svg"
-SNAKE_SVG = ASSETS_DIR / "snake-premium.svg"
+RENDER_ROOT = ASSETS_DIR / "render"
 README_PATH = ROOT / "README.md"
 
 PUBLIC_QUERY = """
@@ -575,8 +575,29 @@ def replace_marker(text: str, name: str, body: str) -> str:
     return pat.sub(f"{s}\n{body}\n{e}", text)
 
 
-def update_readme(metrics: dict, cfg: dict, theme: dict) -> None:
+def update_readme(metrics: dict, cfg: dict, theme: dict, render_rel: str) -> None:
     readme = README_PATH.read_text(encoding="utf-8")
+
+    # 0. Rewrite all local asset image src paths to the unique cache-busted render folder
+    local_svgs = [
+        "hero.svg",
+        "btn-portfolio.svg",
+        "btn-repos.svg",
+        "btn-email.svg",
+        "btn-theme.svg",
+        "stickers.svg",
+        "telemetry-live.svg",
+        "snake-premium.svg",
+        "layers-3d.svg",
+        "workflow.svg",
+        "footer.svg",
+    ]
+    for fname in local_svgs:
+        readme = re.sub(
+            rf'\./assets/(?:render/[^/]+/)?{re.escape(fname)}(?:\?[^"]*)?',
+            f"./{render_rel}/{fname}",
+            readme,
+        )
 
     # 1. Live Snapshot
     rows = []
@@ -805,18 +826,29 @@ def main() -> None:
         "showcase_details": showcase_details,
     }
 
-    render_studio_assets(theme, ASSETS_DIR)
+    # Clean previous render folders and write a unique cache-busted bundle folder
+    # so GitHub Fastly/browser max-age=300 cache updates instantaneously on switch.
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M%S")
+    bundle_name = f"{theme['name']}-{stamp}"
+    bundle_dir = RENDER_ROOT / bundle_name
+    if RENDER_ROOT.exists():
+        shutil.rmtree(RENDER_ROOT)
+    bundle_dir.mkdir(parents=True, exist_ok=True)
+    for legacy in ASSETS_DIR.glob("*.svg"):
+        legacy.unlink()
+
+    render_studio_assets(theme, bundle_dir)
 
     telemetry_out = render_telemetry_svg(metrics, theme)
     ET.fromstring(telemetry_out)
-    TELEMETRY_SVG.write_text(telemetry_out, encoding="utf-8")
+    (bundle_dir / "telemetry-live.svg").write_text(telemetry_out, encoding="utf-8")
 
     snake_out = render_snake_svg(all_weeks, cal["totalContributions"], theme)
     ET.fromstring(snake_out)
-    SNAKE_SVG.write_text(snake_out, encoding="utf-8")
+    (bundle_dir / "snake-premium.svg").write_text(snake_out, encoding="utf-8")
 
-    update_readme(metrics, cfg, theme)
-    print(f"Rendered theme={theme['name']} ({theme['label']}) | {total_repos} repos | {metrics['sync_str']} {metrics['tz_label']}")
+    update_readme(metrics, cfg, theme, f"assets/render/{bundle_name}")
+    print(f"Rendered theme={theme['name']} ({theme['label']}) -> assets/render/{bundle_name} | {total_repos} repos | {metrics['sync_str']} {metrics['tz_label']}")
 
 
 if __name__ == "__main__":
