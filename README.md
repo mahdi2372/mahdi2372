@@ -43,7 +43,7 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 <!-- LIVE_SNAPSHOT_START -->
 <p align="center">
-  <sub>🟢 <b>Live Telemetry Synced:</b> <code>2026-12-27 20:40 BDT</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>365d Contributions:</b> <code>162</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
+  <sub>🟢 <b>Live Telemetry Synced:</b> <code>2026-12-27 20:40 BDT</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>365d Contributions:</b> <code>163</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
 </p>
 
 <details>
