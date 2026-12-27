@@ -147,55 +147,49 @@ def render_hero_centerpiece(theme: dict) -> str:
     cx, cy = 726, 140
 
     if motif == "planet":
-        # 3D Ringed Exoplanet + Spiral Galaxy + Orbiting Moons
+        # Mini 3D Solar System right inside Hero! (Glowing Sun + 4 Orbiting Planets + Ringed Saturn)
+        mini_planets = [
+            ("Mercury", 34, 10, 2.8, "#CBD5E1", "4.2s", "-1.1s"),
+            ("Earth", 54, 15, 4.4, "#38BDF8", "7.4s", "-3.2s"),
+            ("Mars", 74, 21, 3.6, "#FB7185", "10.8s", "-5.8s"),
+        ]
+        back_arcs = []
+        front_arcs = []
+        bodies = []
+        for pname, rx, ry, pr, pcol, dur, beg in mini_planets:
+            back_arcs.append(f'<path d="M -{rx} 0 A {rx} {ry} 0 0 1 {rx} 0" stroke="{pcol}" stroke-opacity="0.24" stroke-width="1"/>')
+            front_arcs.append(f'<path d="M {rx} 0 A {rx} {ry} 0 0 1 -{rx} 0" stroke="{pcol}" stroke-opacity="0.48" stroke-width="1.1"/>')
+            bodies.append(
+                f'<circle r="{pr}" fill="{pcol}" filter="url(#glowSoft)">'
+                f'<animateMotion path="M {rx} 0 A {rx} {ry} 0 0 1 -{rx} 0 A {rx} {ry} 0 0 1 {rx} 0 Z" dur="{dur}" begin="{beg}" repeatCount="indefinite"/>'
+                f'<animate attributeName="opacity" values="1;1;0.45;0.45;1" keyTimes="0;0.48;0.52;0.98;1" dur="{dur}" begin="{beg}" repeatCount="indefinite"/>'
+                f'</circle>'
+            )
+        # Outer Ringed Saturn orbit
+        sat_rx, sat_ry = 98, 28
+        back_arcs.append(f'<path d="M -{sat_rx} 0 A {sat_rx} {sat_ry} 0 0 1 {sat_rx} 0" stroke="{theme["highlight"]}" stroke-opacity="0.25" stroke-width="1.1"/>')
+        front_arcs.append(f'<path d="M {sat_rx} 0 A {sat_rx} {sat_ry} 0 0 1 -{sat_rx} 0" stroke="{theme["highlight"]}" stroke-opacity="0.52" stroke-width="1.2"/>')
+        sat_body = (
+            f'<g>'
+            f'<animateMotion path="M {sat_rx} 0 A {sat_rx} {sat_ry} 0 0 1 -{sat_rx} 0 A {sat_rx} {sat_ry} 0 0 1 {sat_rx} 0 Z" dur="15.5s" begin="-6.0s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="1;1;0.55;0.55;1" keyTimes="0;0.48;0.52;0.98;1" dur="15.5s" begin="-6.0s" repeatCount="indefinite"/>'
+            f'<ellipse rx="12" ry="3.3" transform="rotate(-18)" stroke="{theme["highlight"]}" stroke-width="1.4" fill="none"/>'
+            f'<circle r="5.8" fill="{theme["highlight"]}" stroke="#F59E0B" stroke-width="0.8"/>'
+            f'</g>'
+        )
         return f'''
-  <!-- Spiral Galaxy & Nebula Halo behind Planet -->
   <g transform="translate({cx} {cy})">
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/>
-      <ellipse rx="116" ry="42" transform="rotate(-24)" stroke="{theme['accent2']}" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 8"/>
-      <ellipse rx="126" ry="52" transform="rotate(32)" stroke="{theme['accent']}" stroke-opacity="0.18" stroke-width="1.1" stroke-dasharray="3 9"/>
+    <circle r="76" fill="url(#planetAura)"/>
+    <g transform="rotate(-14)">
+      {"".join(back_arcs)}
+      <circle r="22" fill="url(#sunGrad)" filter="url(#glowSoft)">
+        <animate attributeName="r" values="21;23;21" keyTimes="0;0.5;1" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="15" fill="#FFFBEB" opacity="0.9"/>
+      {"".join(front_arcs)}
+      {"".join(bodies)}
+      {sat_body}
     </g>
-    <circle r="70" fill="url(#planetAura)"/>
-  </g>
-
-  <!-- Back halves of 3D planetary rings (behind planet sphere) -->
-  <g transform="translate({cx} {cy}) rotate(-20)">
-    <path d="M -104 0 A 104 27 0 0 1 104 0" stroke="{theme['accent']}" stroke-opacity="0.38" stroke-width="2.4"/>
-    <path d="M -82 0 A 82 20 0 0 1 82 0" stroke="{theme['accent2']}" stroke-opacity="0.34" stroke-width="1.8"/>
-  </g>
-  <g transform="translate({cx} {cy}) rotate(24)">
-    <path d="M -90 0 A 90 23 0 0 1 90 0" stroke="{theme['highlight']}" stroke-opacity="0.22" stroke-width="1.1" stroke-dasharray="3 4"/>
-  </g>
-
-  <!-- 3D Shaded Exoplanet Sphere -->
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" keyTimes="0;0.5;1" dur="6.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
-    <circle cx="{cx}" cy="{cy}" r="48" fill="url(#planetBody)" stroke="{theme['accent']}" stroke-opacity="0.65" stroke-width="1.2"/>
-    <g clip-path="url(#planetClip)" opacity="0.35">
-      <path d="M{cx-54} {cy-18} Q{cx} {cy-4} {cx+54} {cy-22}" stroke="{theme['accent']}" stroke-width="3" fill="none"/>
-      <path d="M{cx-54} {cy+4} Q{cx} {cy+18} {cx+54} {cy+2}" stroke="{theme['accent2']}" stroke-width="4" fill="none"/>
-      <path d="M{cx-54} {cy+24} Q{cx} {cy+34} {cx+54} {cy+20}" stroke="{theme['highlight']}" stroke-width="2" fill="none"/>
-    </g>
-    <!-- Specular crescent rim -->
-    <path d="M{cx-36} {cy-30} A48 48 0 0 1 {cx+24} {cy-41}" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round"/>
-  </g>
-
-  <!-- Front halves of 3D planetary rings + Orbiting Moons (in front of planet) -->
-  <g transform="translate({cx} {cy}) rotate(-20)">
-    <path d="M 104 0 A 104 27 0 0 1 -104 0" stroke="{theme['accent']}" stroke-opacity="0.88" stroke-width="2.6"/>
-    <path d="M 82 0 A 82 20 0 0 1 -82 0" stroke="{theme['highlight']}" stroke-opacity="0.72" stroke-width="1.6"/>
-    <circle r="5" fill="{theme['highlight']}" filter="url(#glowSoft)">
-      <animateMotion path="M -104 0 A 104 27 0 0 1 104 0 A 104 27 0 0 1 -104 0 Z" dur="7.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.22;0.22;1;1;0.22" keyTimes="0;0.47;0.52;0.97;1" dur="7.2s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-  <g transform="translate({cx} {cy}) rotate(24)">
-    <path d="M 90 0 A 90 23 0 0 1 -90 0" stroke="{theme['accent2']}" stroke-opacity="0.62" stroke-width="1.3"/>
-    <circle r="3.8" fill="{theme['accent2']}" filter="url(#glowSoft)">
-      <animateMotion path="M 90 0 A 90 23 0 0 1 -90 0 A 90 23 0 0 1 90 0 Z" dur="9.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;1;0.22;0.22;1" keyTimes="0;0.47;0.52;0.97;1" dur="9.4s" repeatCount="indefinite"/>
-    </circle>
   </g>'''
 
     if motif == "prism":
@@ -245,7 +239,7 @@ def render_hero_centerpiece(theme: dict) -> str:
     <polygon points="{pts(btop)}" fill="{theme['card']}" stroke="{theme['border']}" stroke-width="1.2"/>
     <polygon points="{pts(bleft)}" fill="{theme['bg0']}" stroke="{theme['border']}" stroke-width="1"/>
     <polygon points="{pts(bright)}" fill="{theme['bg0']}" stroke="{theme['border']}" stroke-width="1"/>
-    <ellipse cx="{cx}" cy="196" rx="32" ry="12" fill="#000000" opacity="0.65">
+    <ellipse cx="{cx}" cy="196" rx="32" ry="12" fill="#000000" opacity="{0.16 if theme.get('is_light') else 0.65}">
       <animate attributeName="rx" values="30;38;30" keyTimes="0;0.5;1" dur="5.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
     </ellipse>
   </g>
@@ -291,10 +285,16 @@ def render_hero(theme: dict) -> str:
       <stop offset="1" stop-color="{theme['bg2']}"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="42" y1="68" x2="480" y2="115" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFFFFF"/>
+      <stop stop-color="{theme.get('title_start', '#FFFFFF')}"/>
       <stop offset="0.55" stop-color="{theme['text_main']}"/>
       <stop offset="1" stop-color="{theme['highlight']}"/>
     </linearGradient>
+    <radialGradient id="sunGrad" cx="0.4" cy="0.4" r="0.65">
+      <stop stop-color="#FFFBEB"/>
+      <stop offset="0.45" stop-color="#FDE047"/>
+      <stop offset="0.82" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </radialGradient>
     <linearGradient id="topRibbon" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
       <stop stop-color="{theme['accent']}"/>
       <stop offset="0.5" stop-color="{theme['accent2']}"/>
@@ -787,9 +787,189 @@ def render_buttons(theme: dict) -> dict[str, str]:
     return rendered
 
 
+def render_solar_system(theme: dict) -> str:
+    """Render full 8-planet 3D perspective animated Solar System observatory SVG."""
+    esc = html.escape
+    # Keep space observatory dark deep-cosmos inside frame even when theme is light frost
+    space_bg0 = "#02010A" if theme.get("is_light") else theme["bg0"]
+    space_bg1 = "#07061C" if theme.get("is_light") else theme["bg1"]
+    space_bg2 = "#11092E" if theme.get("is_light") else theme["bg2"]
+    space_text = "#F8FAFC" if theme.get("is_light") else theme["text_main"]
+    space_muted = "#94A3B8" if theme.get("is_light") else theme["text_muted"]
+
+    cx, cy = 440, 166
+    rng = random.Random(4207)
+    stars = []
+    for i in range(56):
+        sx = round(rng.uniform(14, 866), 1)
+        sy = round(rng.uniform(14, 304), 1)
+        sr = round(rng.choice([0.6, 0.8, 1.0, 1.3, 1.6]), 2)
+        sc = rng.choice(["#FFFFFF", "#BAE6FD", "#FDE68A", "#E9D5FF", "#94A3B8"])
+        op = round(rng.uniform(0.3, 0.9), 2)
+        if i % 3 == 0:
+            dur = round(rng.uniform(2.5, 5.5), 1)
+            stars.append(
+                f'<circle cx="{sx}" cy="{sy}" r="{sr}" fill="{sc}" opacity="{op}">'
+                f'<animate attributeName="opacity" values="0.2;{op};0.2" keyTimes="0;0.5;1" dur="{dur}s" repeatCount="indefinite"/>'
+                f'</circle>'
+            )
+        else:
+            stars.append(f'<circle cx="{sx}" cy="{sy}" r="{sr}" fill="{sc}" opacity="{op}"/>')
+
+    # 8 Planets: (name, rx, ry, radius, grad_or_color, ring_stroke, dur_s, begin_s, extra)
+    planets = [
+        ("Mercury", 48, 13, 2.8, "#A8A29E", "#64748B", 4.4, -1.2, None),
+        ("Venus", 72, 20, 4.2, "#FDE68A", "#F59E0B", 6.8, -3.5, None),
+        ("Earth", 104, 28, 5.3, "url(#earthGrad)", "#38BDF8", 10.2, -2.4, "earth_moon"),
+        ("Mars", 136, 37, 4.0, "#EF4444", "#F87171", 14.0, -8.1, None),
+        ("Jupiter", 210, 57, 10.4, "url(#jupGrad)", "#FB923C", 21.0, -5.2, None),
+        ("Saturn", 274, 74, 8.2, "url(#satGrad)", "#FDE68A", 28.0, -16.4, "saturn_rings"),
+        ("Uranus", 336, 91, 6.2, "#67E8F9", "#22D3EE", 36.0, -22.0, None),
+        ("Neptune", 398, 108, 6.0, "#3B82F6", "#60A5FA", 44.0, -11.5, None),
+    ]
+
+    back_orbits, front_orbits, planet_nodes = [], [], []
+    # Asteroid belt between Mars (136) and Jupiter (210): rx ~ 166..180
+    for k in range(32):
+        arx = round(rng.uniform(164, 182), 1)
+        ary = round(arx * 0.27, 1)
+        adur = round(rng.uniform(16.0, 19.5), 1)
+        abeg = round(-rng.uniform(0, adur), 1)
+        planet_nodes.append(
+            f'<circle r="1.1" fill="#94A3B8" opacity="0.55">'
+            f'<animateMotion path="M {arx} 0 A {arx} {ary} 0 0 1 -{arx} 0 A {arx} {ary} 0 0 1 {arx} 0 Z" dur="{adur}s" begin="{abeg}s" repeatCount="indefinite"/>'
+            f'</circle>'
+        )
+
+    for pname, rx, ry, pr, pfill, rcol, dur, beg, extra in planets:
+        back_orbits.append(f'<path d="M -{rx} 0 A {rx} {ry} 0 0 1 {rx} 0" stroke="{rcol}" stroke-opacity="0.22" stroke-width="1"/>')
+        front_orbits.append(f'<path d="M {rx} 0 A {rx} {ry} 0 0 1 -{rx} 0" stroke="{rcol}" stroke-opacity="0.45" stroke-width="1.1"/>')
+        motion = f'M {rx} 0 A {rx} {ry} 0 0 1 -{rx} 0 A {rx} {ry} 0 0 1 {rx} 0 Z'
+        depth_op = f'<animate attributeName="opacity" values="1;1;0.58;0.58;1" keyTimes="0;0.48;0.52;0.98;1" dur="{dur}s" begin="{beg}s" repeatCount="indefinite"/>'
+
+        if extra == "earth_moon":
+            planet_nodes.append(
+                f'<g>'
+                f'<animateMotion path="{motion}" dur="{dur}s" begin="{beg}s" repeatCount="indefinite"/>'
+                f'{depth_op}'
+                f'<ellipse rx="11.5" ry="4.4" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="0.6" fill="none"/>'
+                f'<circle r="{pr}" fill="{pfill}" stroke="#BAE6FD" stroke-width="0.7"/>'
+                f'<circle r="1.7" fill="#E2E8F0">'
+                f'<animateMotion path="M 11.5 0 A 11.5 4.4 0 0 1 -11.5 0 A 11.5 4.4 0 0 1 11.5 0 Z" dur="2.2s" repeatCount="indefinite"/>'
+                f'</circle>'
+                f'</g>'
+            )
+        elif extra == "saturn_rings":
+            planet_nodes.append(
+                f'<g>'
+                f'<animateMotion path="{motion}" dur="{dur}s" begin="{beg}s" repeatCount="indefinite"/>'
+                f'{depth_op}'
+                f'<g transform="rotate(-18)"><path d="M -17 0 A 17 4.6 0 0 1 17 0" stroke="#FDE68A" stroke-opacity="0.55" stroke-width="2.1" fill="none"/></g>'
+                f'<circle r="{pr}" fill="{pfill}" stroke="#FEF08A" stroke-width="0.6"/>'
+                f'<g transform="rotate(-18)"><path d="M 17 0 A 17 4.6 0 0 1 -17 0" stroke="#FEF08A" stroke-opacity="0.92" stroke-width="2.3" fill="none"/></g>'
+                f'</g>'
+            )
+        else:
+            planet_nodes.append(
+                f'<circle r="{pr}" fill="{pfill}" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.5">'
+                f'<animateMotion path="{motion}" dur="{dur}s" begin="{beg}s" repeatCount="indefinite"/>'
+                f'{depth_op}'
+                f'</circle>'
+            )
+
+    legend_items = [
+        ("Mercury", "#A8A29E", 30),
+        ("Venus", "#FDE68A", 104),
+        ("Earth", "#38BDF8", 170),
+        ("Mars", "#EF4444", 234),
+        ("Jupiter", "#FB923C", 294),
+        ("Saturn", "#FDE68A", 364),
+        ("Uranus", "#67E8F9", 432),
+        ("Neptune", "#3B82F6", 502),
+    ]
+    legend_svg = "".join(
+        f'<circle cx="{lx}" cy="297" r="3.4" fill="{lc}"/><text x="{lx+8}" y="301" fill="{space_muted}" font-size="11">{ln}</text>'
+        for ln, lc, lx in legend_items
+    )
+
+    return f'''<svg width="880" height="318" viewBox="0 0 880 318" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sol-title sol-desc">
+  <title id="sol-title">Animated 3D Solar System Observatory</title>
+  <desc id="sol-desc">Real-time animated 3D perspective Solar System with Sun, all 8 planets, Earth Moon, Asteroid Belt, and Saturn Rings.</desc>
+  <defs>
+    <clipPath id="solClip"><rect x="1" y="1" width="878" height="316" rx="16"/></clipPath>
+    <linearGradient id="solBg" x1="0" y1="0" x2="880" y2="318" gradientUnits="userSpaceOnUse">
+      <stop stop-color="{space_bg0}"/>
+      <stop offset="0.5" stop-color="{space_bg1}"/>
+      <stop offset="1" stop-color="{space_bg2}"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#FDE047" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#F97316" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#EA580C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunCore" cx="0.38" cy="0.36" r="0.65">
+      <stop stop-color="#FFFBEB"/>
+      <stop offset="0.45" stop-color="#FDE047"/>
+      <stop offset="0.82" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </radialGradient>
+    <radialGradient id="earthGrad" cx="0.35" cy="0.3" r="0.7">
+      <stop stop-color="#BAE6FD"/>
+      <stop offset="0.45" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </radialGradient>
+    <linearGradient id="jupGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FED7AA"/>
+      <stop offset="0.4" stop-color="#EA580C"/>
+      <stop offset="0.7" stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#7C2D12"/>
+    </linearGradient>
+    <radialGradient id="satGrad" cx="0.35" cy="0.3" r="0.7">
+      <stop stop-color="#FEF9C3"/>
+      <stop offset="0.6" stop-color="#EAB308"/>
+      <stop offset="1" stop-color="#78350F"/>
+    </radialGradient>
+    <filter id="solBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#solClip)">
+    <rect width="880" height="318" fill="url(#solBg)"/>
+    {"".join(stars)}
+  </g>
+  <rect x="1" y="1" width="878" height="316" rx="16" stroke="{theme['border']}" stroke-width="1.5"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <circle cx="31" cy="28" r="4.5" fill="#FDE047" filter="url(#solBlur)"/>
+    <text x="45" y="33" fill="{space_text}" font-size="13.5" font-weight="800" letter-spacing="2">SOLAR SYSTEM OBSERVATORY</text>
+    <rect x="582" y="16" width="274" height="24" rx="12" fill="{space_bg0}" stroke="{theme['accent']}" stroke-opacity="0.5"/>
+    <text x="719" y="32" text-anchor="middle" fill="{space_muted}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">8 PLANETS · EARTH+MOON · ASTEROID BELT</text>
+  </g>
+
+  <g transform="translate({cx} {cy})">
+    {"".join(back_orbits)}
+    <circle r="44" fill="url(#sunGlow)">
+      <animate attributeName="r" values="40;50;40" keyTimes="0;0.5;1" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="22" fill="url(#sunCore)" filter="url(#solBlur)"/>
+    {"".join(front_orbits)}
+    {"".join(planet_nodes)}
+  </g>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    {legend_svg}
+    <text x="844" y="301" text-anchor="end" fill="{space_muted}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">ACTIVE: {esc(theme['label'])}</text>
+  </g>
+</svg>
+'''
+
+
 def render_studio_assets(theme: dict, assets_dir: Path) -> None:
     files = {
         "hero.svg": render_hero(theme),
+        "solar-system.svg": render_solar_system(theme),
         "stickers.svg": render_stickers(theme),
         "layers-3d.svg": render_layers_3d(theme),
         "workflow.svg": render_workflow(theme),

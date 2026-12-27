@@ -1,0 +1,11 @@
+<svg width="146" height="30" viewBox="0 0 146 30" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EMAIL HELLO">
+  <defs><clipPath id="clip"><rect x="0.5" y="0.5" width="145" height="29" rx="7"/></clipPath></defs>
+  <g clip-path="url(#clip)">
+    <rect width="146" height="30" fill="#08061F"/>
+    <rect x="90" y="0" width="56" height="30" fill="#FDE68A"/>
+  </g>
+  <rect x="0.75" y="0.75" width="144.5" height="28.5" rx="7" stroke="#FDE68A" stroke-opacity="0.72" stroke-width="1.2"/>
+  <rect x="13" y="10" width="14" height="10" rx="2" fill="none" stroke="#FDE68A" stroke-width="1.5"/><path d="M13 11 L20 16 L27 11" stroke="#FDE68A" stroke-width="1.4" fill="none"/>
+  <text x="40" y="19" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">EMAIL</text>
+  <text x="118.0" y="19" text-anchor="middle" fill="#02010A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1">HELLO</text>
+</svg>

@@ -581,6 +581,7 @@ def update_readme(metrics: dict, cfg: dict, theme: dict, render_rel: str) -> Non
     # 0. Rewrite all local asset image src paths to the unique cache-busted render folder
     local_svgs = [
         "hero.svg",
+        "solar-system.svg",
         "btn-portfolio.svg",
         "btn-repos.svg",
         "btn-email.svg",
