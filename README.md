@@ -8,6 +8,7 @@
   <a href="https://mahdi-islam.vercel.app/"><img src="./assets/btn-portfolio.svg" height="28" alt="Portfolio" /></a>
   <a href="https://github.com/mahdi2372?tab=repositories"><img src="./assets/btn-repos.svg" height="28" alt="Repositories" /></a>
   <a href="mailto:mahdiislam237@gmail.com"><img src="./assets/btn-email.svg" height="28" alt="Email" /></a>
+  <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml"><img src="./assets/btn-theme.svg" height="28" alt="Switch Theme" /></a>
   <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml"><img src="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml/badge.svg" height="24" alt="Real-Time Telemetry Sync" /></a>
 </p>
 
@@ -44,16 +45,16 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 <br />
 
 <div align="center">
-  <img src="./assets/snake-premium.svg" width="100%" alt="Animated Noir Champagne Gold Contribution Snake Game eating real 365-day GitHub contributions" />
+  <img src="./assets/snake-premium.svg" width="100%" alt="Animated Cosmic Universe Contribution Snake Game eating real 365-day GitHub contributions" />
 </div>
 
 <!-- LIVE_SNAPSHOT_START -->
 <p align="center">
-  <sub>🟢 <b>Live Synced:</b> <code>2026-12-27 23:33 BDT</code> · <b>Repos:</b> <code>84 (24 pub · 60 priv)</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
+  <sub>🟢 <b>Live Synced:</b> <code>2026-12-27 23:43 BDT</code> · <b>Theme:</b> <code>cosmic-universe</code> · <b>Repos:</b> <code>84 (24 pub · 60 priv)</code> · <b>Portfolio:</b> <code>200 OK</code> · <b>Latest Ship:</b> <a href="https://github.com/mahdi2372/Devil-eye/releases/tag/v0.8.3"><code>Devil-eye v0.8.3</code></a></sub>
 </p>
 
 <details>
-  <summary><b>📡 Live Ecosystem Snapshot &amp; Release Feed</b> <sub>(24 public · 60 private [verified baseline] · auto-updated every 6h)</sub></summary>
+  <summary><b>📡 Live Ecosystem Snapshot &amp; Release Feed</b> <sub>(24 public · 60 private [live API] · auto-updated every 6h)</sub></summary>
 
 | Public Showcase Repo | Language | Latest Release | Last Pushed |
 | --- | --- | --- | --- |
@@ -65,6 +66,24 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 
 </details>
 <!-- LIVE_SNAPSHOT_END -->
+
+<!-- THEME_STUDIO_START -->
+<details>
+  <summary><b>🎨 Theme Studio — 6 Full Designs &amp; 1-Click Switcher</b> <sub>(Active: <code>COSMIC UNIVERSE</code> · <a href="https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml">Switch Theme via Actions</a>)</sub></summary>
+
+Switch the entire profile aesthetic (hero 3D scene, stickers, live telemetry HUD, snake arena, architecture stack, workflow &amp; buttons) in **1 click**: open [**Actions → Update Real-Time Telemetry → Run workflow**](https://github.com/mahdi2372/mahdi2372/actions/workflows/update-profile.yml) and pick any theme from the dropdown (or edit `"theme"` in `profile.config.json`).
+
+| Theme ID | Name | Visual Style | Status |
+| --- | --- | --- | --- |
+| `cosmic-universe` | **COSMIC UNIVERSE** | Deep-Space Galaxy · Ringed Exoplanet · Nebula Starfield | **Active ✓** |
+| `cyberpunk-neon` | **CYBERPUNK SYNTHWAVE** | Laser Horizon · Holographic Prism · Hot Neon Magenta & Cyan | Available |
+| `crimson-eclipse` | **CRIMSON ECLIPSE** | Solar Eclipse Corona · Volcanic Obsidian · Molten Ember | Available |
+| `matrix-terminal` | **MATRIX TUI CONSOLE** | Phosphor CRT Scanlines · Terminal Matrix · Cyber Shell | Available |
+| `arctic-titanium` | **ARCTIC TITANIUM** | Frosted Glass Minimal · Brushed Silver · Glacial Ice | Available |
+| `noir-gold` | **NOIR CHAMPAGNE GOLD** | Obsidian Carbon · 24K Gold Bevels · Champagne Highlights | Available |
+
+</details>
+<!-- THEME_STUDIO_END -->
 
 ---
 
@@ -138,10 +157,10 @@ I work across web platforms, native Android and Windows desktop utilities, devel
 <details>
   <summary><b>⚙️ How This Real-Time Profile Engine Works</b></summary>
 
-- **Zero third-party downtime:** Custom Python renderer (`scripts/update_telemetry.py`) generates local animated 3D glassmorphic SVGs (`telemetry-live.svg` + `snake-premium.svg`) served directly from GitHub.
+- **Zero third-party downtime:** Custom Python studio (`scripts/svg_studio.py` + `scripts/theme_presets.py` + `scripts/update_telemetry.py`) generates all 11 local animated 3D SVGs directly inside GitHub.
 - **Live public + private telemetry:** Queries GitHub GraphQL (`contributionsCollection`, 52-week shortest-path snake grid, original-repo language bytes, showcase releases) and checks live portfolio uptime (`mahdi-islam.vercel.app`). Supports `GH_PROFILE_TOKEN` for live private repository counts/code bytes, with safe `profile.config.json` baseline fallback when running under repo-scoped `GITHUB_TOKEN`.
-- **Automated sync:** `.github/workflows/update-profile.yml` runs on a 6-hour cron schedule, on config/script updates, and via manual dispatch (`workflow_dispatch`).
-- **Themeable & Configurable:** Switch themes (`obsidian-aurora`, `royal-gold`, `emerald-cyber`), curate private showcase entries, exclude noisy repos, and tune showcase repositories in `profile.config.json`.
+- **Automated sync + 1-click theme switch:** `.github/workflows/update-profile.yml` runs every 6 hours and provides a `workflow_dispatch` dropdown to switch across 6 full theme styles (`cosmic-universe`, `cyberpunk-neon`, `crimson-eclipse`, `matrix-terminal`, `arctic-titanium`, `noir-gold`).
+- **Configurable:** Customize active theme, private showcase entries, excluded repos, and showcase repositories in `profile.config.json`.
 
 </details>
 
